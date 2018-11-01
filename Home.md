@@ -1,6 +1,6 @@
 # Team "Behebung einer Notlage" - Wiki & Dokumentation
 
-Inhalte:
+Inhalt:
 
 Domain Model:
 
