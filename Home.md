@@ -1,3 +1,3 @@
 # Team "Behebung einer Notlage" - Wiki & Dokumentation
 
-[[Übersicht Aggregations]]
+[[Domain_Model]]
