@@ -10,4 +10,8 @@ Rohmitschrift Vortrag:
 
 [[Vortrag REST]]
 
+Stichpunktpapiere zu Vorträgen:
+
+[[Stichpunktpapiere]]
+
 
