@@ -14,4 +14,11 @@ Stichpunktpapiere zu Vorträgen:
 
 [[Stichpunktpapiere]]
 
+Decision Log:
+
+[[Decision Log]]
+
+Ubiquitous Language:
+
+[[Ubiquitous Language]]
 
