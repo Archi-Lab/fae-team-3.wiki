@@ -4,19 +4,9 @@
 ![](Domain-Model.svg)
 
 ## Anmerkungen zum aktuellen Stand
-- Entity und Value Objects:
-	- Value Objects sind unveränderlich und erhalten Identität ausschließlich durch ihre Werte.
+- Das Modell wurde überarbeitet um Microservicegrenzen besser darzustellen
 
-
-- Services könnten wie dargestellt modelliert werden, die Services "Notlage lösen" und "Benachrichtigung bestätigen" könnten aber auch zu ihre entsprechenden
-Objekten zugeordnet werden.
-	- Eventuell erweist sich die aktuelle Serviceaufteilung als ungünstig.
-
-Das Modell muss überarbeitet werden:
-
-- Entitäten und Valueobjekte müssen korrigiert werden
-
-- Serviceeinteilung sollte noch einmal angesehen werden
+- API wurden Kontexten zugeordnets
 
 ## Dateien
 

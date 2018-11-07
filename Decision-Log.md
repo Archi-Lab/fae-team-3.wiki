@@ -48,14 +48,19 @@
 3. *MS-*Notlage sendet eine *Benachrichtigung* an *MS-*BP
 
 4. *MS-*BP berechnet intern welcher *Bezugsperson* die Nachricht über welchen *Kommunikationskanal* zustestellt werden muss und wartet auf eine Antwort.
+
 Dabei wird eine *Anfrage* angelegt.
+
 (Erfolgt nach Ablauf einer Wartezeit keine Antwort auf die *Anfrage* sendet *MS-*BP die *Nachricht* an weitere niedriger priorisierte Bezugspersonen)
 
 5. Wurde die *Anfrage* *bestätigt* meldet *MS-*BP dies an *MS-*Notlage
+
 *MS-*Notlage vermerkt die Statusänderung der *Notlage*
 
 6. Wurde die *Anfrage* *gelöst* meldet *MS-*BP dies an *MS-*Notlage
+
 *MS-*Notlage vermerkt die Statusänderung der *Notlage*
+
 *MS-*BP entfernt die *Anfrage*
 
 
