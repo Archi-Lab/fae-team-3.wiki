@@ -1,10 +1,10 @@
-#Domain Model
+# Domain Model
 
-##Aktueller Stand
+## Aktueller Stand
 
 ![Domain Model](Domain-Model.svg "Domain Model")
 
-##Anmerkungen zum aktuellen Stand
+## Anmerkungen zum aktuellen Stand
 - Entity und Value Objects:
 	- Value Objects sind unveränderlich und erhalten Identität ausschließlich durch ihre Werte.
 
@@ -19,7 +19,7 @@ Das Modell muss überarbeitet werden:
 
 - Serviceeinteilung sollte noch einmal angesehen werden
 
-##Dateien
+## Dateien
 
 (Rechtsklick -> Ziel speichern unter)
 
