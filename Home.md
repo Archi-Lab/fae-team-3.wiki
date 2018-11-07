@@ -1,10 +1,10 @@
 # Team "Behebung einer Notlage" - Wiki & Dokumentation
 
-##Inhalt:
+## Inhalt:
 
-[Domain Model](Domain Model)
+[Domain Model](Domain-Model)
 
- [Stichpunktpapiere zu Vorträgen](Stichpunktpapiere)
+[Stichpunktpapiere zu Vorträgen](Stichpunktpapiere)
 
 [Decision Log](Decision-Log)
 
