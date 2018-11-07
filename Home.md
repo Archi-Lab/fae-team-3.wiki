@@ -1,24 +1,11 @@
 # Team "Behebung einer Notlage" - Wiki & Dokumentation
 
-Inhalt:
+##Inhalt:
 
-Domain Model:
+[Domain Model](https://github.com/Archi-Lab/fae-team-3/wiki/Domain Model)
 
-[Domain Model](https://github.com/Archi-Lab/fae-team-3/wiki/Domain-Model)
+ [Stichpunktpapiere zu Vorträgen](https://github.com/Archi-Lab/fae-team-3/wiki/Stichpunktpapiere)
 
-Rohmitschrift Vortrag:
+[Decision Log](https://github.com/Archi-Lab/fae-team-3/wiki/Stichpunktpapiere)
 
-[[Vortrag REST]]
-
-Stichpunktpapiere zu Vorträgen:
-
-[[Stichpunktpapiere]]
-
-Decision Log:
-
-[[Decision Log]]
-
-Ubiquitous Language:
-
-[[Ubiquitous Language]]
-
+[Ubiquitous Language](https://github.com/Archi-Lab/fae-team-3/wiki/Stichpunktpapiere)
