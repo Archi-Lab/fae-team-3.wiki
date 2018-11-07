@@ -4,7 +4,7 @@ Inhalt:
 
 Domain Model:
 
-[Domain Model](Domain Model)
+[Domain Model](https://github.com/Archi-Lab/fae-team-3/wiki/Domain-Model)
 
 Rohmitschrift Vortrag:
 
