@@ -1,4 +1,4 @@
-#Kernaussagen aus Oliver Drotbohms Vortrag am 02.11.2018
+# Kernaussagen aus Oliver Drotbohms Vortrag am 02.11.2018
 
 1. Eine gute REST‑API zu designen ist ohne ein gutes Domain Model nur schwer möglich. 
     
