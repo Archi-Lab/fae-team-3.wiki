@@ -13,4 +13,4 @@
 
 [Kernaussagen (PDF)](Vortrag-I-Stichpunkte.pdf)
 
-[Kernaussagen (ODT)](Vortrag-I-Stichpunkte.odt))
+[Kernaussagen (ODT)](Vortrag-I-Stichpunkte.odt)
