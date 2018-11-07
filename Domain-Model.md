@@ -6,7 +6,7 @@
 ## Anmerkungen zum aktuellen Stand
 - Das Modell wurde überarbeitet um Microservicegrenzen besser darzustellen
 
-- API wurden Kontexten zugeordnets
+- API wurden Kontexten zugeordnet
 
 ## Dateien
 
