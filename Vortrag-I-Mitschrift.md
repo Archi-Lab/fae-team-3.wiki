@@ -1,6 +1,6 @@
-#Mitschrift: Vortrag Oliver Drotbohm am 02.11.2018
+# Mitschrift: Vortrag Oliver Drotbohm am 02.11.2018
 
-##Mitschrift:
+## Mitschrift:
 
 >Oliver Drotbohm
 >
