@@ -1,10 +1,14 @@
-Stichpunktpapiere zu den Vorträgen:
+#Stichpunktpapiere zu den Vorträgen:
 
-Rechtsklick -> Ziel speichern unter
+##Vortrag I: Oliver Drotbohm (02.11.2018)
+###Stichpunkte
 
-Vortrag I:
+[Kernaussagen](Vortrag-I-Stichpunkte)
 
-[Vortrag I Stichpunkte (PDF)](Vortrag_I_Stichpunkte.pdf "Vorschlag: Stichpunktpapier zu Vortrag I: REST")
+ [Vortragsnotizen](Vortrag-I-Mitschrift)
 
-[Vortrag I Stichpunkte (ODT)](Vortrag_I_Stichpunkte.odt "Vorschlag: Stichpunktpapier zu Vortrag I: REST")
+###Dateien
+(Rechtsklick -> Ziel speichern unter)
 
+[Kernaussagen (PDF)](Vortrag-I-Stichpunkte.pdf)
+[Kernaussagen (ODT)](Vortrag-I-Stichpunkte.odt))

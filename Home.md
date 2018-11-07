@@ -2,10 +2,10 @@
 
 ##Inhalt:
 
-[Domain Model](https://github.com/Archi-Lab/fae-team-3/wiki/Domain Model)
+[Domain Model](Domain Model)
 
- [Stichpunktpapiere zu Vorträgen](https://github.com/Archi-Lab/fae-team-3/wiki/Stichpunktpapiere)
+ [Stichpunktpapiere zu Vorträgen](Stichpunktpapiere)
 
-[Decision Log](https://github.com/Archi-Lab/fae-team-3/wiki/Stichpunktpapiere)
+[Decision Log](Decision-Log)
 
-[Ubiquitous Language](https://github.com/Archi-Lab/fae-team-3/wiki/Stichpunktpapiere)
+[Ubiquitous Language](Ubiquitous-Language)
