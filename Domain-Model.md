@@ -1,8 +1,7 @@
 # Domain Model
 
 ## Aktueller Stand
-
-![Domain Model](Domain-Model.svg "Domain Model")
+![](Domain-Model.png)
 
 ## Anmerkungen zum aktuellen Stand
 - Entity und Value Objects:
