@@ -95,6 +95,17 @@ Notlage nutzt primär die anderen Mikroservices zur Arbeit.
 ![](https://github.com/Archi-Lab/fae-team-3/blob/master/Notlage/temp-daten/Modell%20graphisch%20v1.png)
 
 
+## Vorschlag 2
+Aggregate  
+DVP  
+BP 
+Benachrichtigung  
+Fachlicher Administrator  
+
+Notlage wird in DVP eingetragen, dann wird BP ermittelt, dann wird Benachrichtigung versendet,dann sit Notlage behoben.
+
+Die Aggregate und Top Entitäten sollten Zustände haben.
+
 ## Alter Stand
 ![](Domain-Model.svg)
 
