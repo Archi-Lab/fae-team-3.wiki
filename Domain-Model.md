@@ -89,9 +89,10 @@ Notlage nutzt primär die anderen Mikroservices zur Arbeit.
 
 ## Dateien
 (Rechtsklick -> Ziel speichern unter)  
-[Domain Model (PDF)](Domain-Model.pdf "Domain Model (PDF)")  
-[Domain Model (xml)](Domain-Model.odg "Domain Model (ODG)")  
+[Domain Model (PDF)](https://github.com/Archi-Lab/fae-team-3/blob/master/Notlage/temp-daten/Modell%20graphisch%20v1.pdf)  
+[Domain Model (xml)](https://github.com/Archi-Lab/fae-team-3/blob/master/Notlage/temp-daten/Modell%20graphisch%20v1.xml)  
 
+![](https://github.com/Archi-Lab/fae-team-3/blob/master/Notlage/temp-daten/Modell%20graphisch%20v1.png)
 
 
 ## Alter Stand
