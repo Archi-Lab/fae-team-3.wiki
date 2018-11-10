@@ -73,6 +73,17 @@ Wenn Bestätigt oder Abgelejhnt wird, ändert sich der Zustand.
 Notlage kann Benachrichtigung  von außen schließen und abfragen.
 
 
+### Fachlicher Administrator
+***Daten:***  
+* Fachlicher Administrator (e)
+
+***Zustände:***  
+
+***API:***  
+
+***Ablauf:***  
+Fachlicher Administrator prüft die BP in DVP und ändert Zuverlässigkeit.
+
 ***Allgemeiner Ablauf in der Domaine:***  
 Notlage nutzt primär die anderen Mikroservices zur Arbeit.
 
