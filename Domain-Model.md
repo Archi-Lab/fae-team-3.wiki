@@ -72,8 +72,8 @@ Wenn Bestätigt oder Abgelejhnt wird, ändert sich der Zustand.
 Notlage kann Benachrichtigung  von außen schließen und abfragen.
 
 
-***Allgeminer Ablauf in der Domaine:***  
-Notlage nutzt primär die adneren Mikroservices zur Arbeit.
+***Allgemeiner Ablauf in der Domaine:***  
+Notlage nutzt primär die anderen Mikroservices zur Arbeit.
 
 ## Alter Stand
 ![](Domain-Model.svg)
