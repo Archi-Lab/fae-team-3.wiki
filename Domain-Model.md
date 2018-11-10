@@ -64,7 +64,8 @@ absage
 ***API:***  
 lege neue Benachrichtigung an    
 get Zustand 
-schließe  offene Benachrichtigung 
+schließe  
+offene Benachrichtigung 
 
 ***Ablauf:***  
 Notlage legt Benachrichtigung an. Diese versucht auf allen Kanälen Kontakt aufzunehmen.
