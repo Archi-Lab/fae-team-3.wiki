@@ -27,7 +27,7 @@ Notlage entscheidet über den Timeout und kann Benachrichtigung informieren die 
 ***Daten:***  
 DVP(e)  
 * DVP-ID (v)  
-* BP(v)  
+* BP(e)  
   - Priorität (v)  
   - Verfügbarkeit (v)  
   - Kontaktdaten (v)
