@@ -1,6 +1,10 @@
 # Domain Model
+## Vorschlag 1
 
-## Aktueller Stand
+
+
+
+## Alter Stand
 ![](Domain-Model.svg)
 
 ## Anmerkungen zum aktuellen Stand
