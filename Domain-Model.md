@@ -2,38 +2,78 @@
 ## Vorschlag 1
 
 ### Notlage - Aggregate
-|Daten
-|
-|
-**Daten:**
+***Daten:***  
+Notlage (e)  
+* DVP-ID (v)  
+* Nachricht (v)
 
-Notlage (e)
-* DVP-ID(v)
-* Nachricht(v)
+***Zustände:***  
+offen  
+suche BP  
+kontaktiere BP  
+BP wurde informiert
 
-**Zustände:**
+***API:***  
+lege neue Notlage an  
+Get Notlage  
 
-* offen
-* suche BP
-* BP wurde informiert
-
-**API:**
-
-* Lege neue Notlage an
-* Get Notlage
+***Ablauf:***  
+Notlage wird von außen neu angelegt / bzw. es existiert bereits ein Notlage Objekt für jede DVP / bzw. das Aggregate ist DVP und dieser hat einen Zustand Notlage.
+Notlage meldet neue Notlage an DVP und bekommt Liste mit BP. Dann wird deise Liste iteriert und an das Aggregate Benachrichtigung wird jeweils die Kontaktdaten einer BP gesendet.
+Notlage kann jetzt Benachrichtigung über Zustand abfragen, ob es eine Anwort gab, oder absage oder sie noch offen ist.
+Notlage entscheidet über den Timeout und kann Benachrichtigung informieren die aktuelle Benachrichtigung zu beenden.
 
 ### DVP
-**Daten:**
+***Daten:***  
+DVP(e)  
+* DVP-ID (v)  
+* BP(v)  
+  - Priorität (v)  
+  - Verfügbarkeit (v)  
+  - Kontaktdaten (v)
 
-* DVP(e)
-* DVP-ID(v)
-* BP(e)
- * Priorität
- * Verfügbarkeit
- * Kontaktdaten
-**Zustände**
+***Zustände:***  
+gut  
+befindet sich in Notlage  
+
+***API:***  
+lege neue DVP an  
+update DVP  
+Get DVP  
+melde Notlage
+
+***Ablauf:***  
+DVP wird informiert über eine neue Notlage und ermittelt alle zugehörigen BP und sendet diese zurück als return Wert.
+Später wird DVP informiert , dass eine BP informiert wurde.
+Fachlicher Administrator kann Daten abfragen und ändern.
 
 
+### Benachrichtigung
+***Daten:***  
+Benachrichtigung(e)  
+* DVP-ID (v)  
+* BP-ID(v)  
+* Kontaktdaten (v)  
+* Zustand (v)
+
+***Zustände:***  
+kontakt wird aufgenommen  
+bestätigung  
+absage  
+
+***API:***  
+lege neue Benachrichtigung an    
+get Zustand 
+schließe  offene Benachrichtigung 
+
+***Ablauf:***  
+Notlage legt Benachrichtigung an. Diese versucht auf allen Kanälen Kontakt aufzunehmen.
+Wenn Bestätigt oder Abgelejhnt wird, ändert sich der Zustand.
+Notlage kann Benachrichtigung  von außen schließen und abfragen.
+
+
+***Allgeminer Ablauf in der Domaine:***  
+Notlage nutzt primär die adneren Mikroservices zur Arbeit.
 
 ## Alter Stand
 ![](Domain-Model.svg)
