@@ -1,6 +1,37 @@
 # Domain Model
 ## Vorschlag 1
 
+### Notlage - Aggregate
+|Daten
+|
+|
+**Daten:**
+
+Notlage (e)
+* DVP-ID(v)
+* Nachricht(v)
+
+**Zustände:**
+
+* offen
+* suche BP
+* BP wurde informiert
+
+**API:**
+
+* Lege neue Notlage an
+* Get Notlage
+
+### DVP
+**Daten:**
+
+* DVP(e)
+* DVP-ID(v)
+* BP(e)
+ * Priorität
+ * Verfügbarkeit
+ * Kontaktdaten
+**Zustände**
 
 
 
