@@ -102,9 +102,26 @@ BP
 Benachrichtigung  
 Fachlicher Administrator  
 
+***Ablauf:***  
 Notlage wird in DVP eingetragen, dann wird BP ermittelt, dann wird Benachrichtigung versendet,dann sit Notlage behoben.
 
-Die Aggregate und Top Entitäten sollten Zustände haben.
+## Vorschlag 3
+Aggregate  
+Notlage  
+BP 
+Benachrichtigung  
+Fachlicher Administrator  
+
+***Ablauf:***  
+Notlage wird erzeugt. Dann Sendet Notlage an Benachrichtigung die Aufforderung, die BP von DVP zu informieren.
+Benachrichtigung holt sich die benötigten Informationen von BP.
+Benachrichtigung versucht zu benachrichtigen, prüft auch auf Timeout und meldet Ergebnisse zu Notlage.
+
+
+
+
+Die Aggregate und Top Entitäten sollten Zustände haben.  
+Oder zuerst alles in einen Mikroservice packen und dann sinnvoll abspalten.
 
 ## Alter Stand
 ![](Domain-Model.svg)
