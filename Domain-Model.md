@@ -87,6 +87,13 @@ Fachlicher Administrator prüft die BP in DVP und ändert Zuverlässigkeit.
 ***Allgemeiner Ablauf in der Domaine:***  
 Notlage nutzt primär die anderen Mikroservices zur Arbeit.
 
+## Dateien
+(Rechtsklick -> Ziel speichern unter)  
+[Domain Model (PDF)](Domain-Model.pdf "Domain Model (PDF)")  
+[Domain Model (xml)](Domain-Model.odg "Domain Model (ODG)")  
+
+
+
 ## Alter Stand
 ![](Domain-Model.svg)
 
