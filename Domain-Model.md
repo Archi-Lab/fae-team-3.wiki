@@ -95,6 +95,7 @@ Notlage nutzt primär die anderen Mikroservices zur Arbeit.
 ![](https://github.com/Archi-Lab/fae-team-3/blob/master/Notlage/temp-daten/Modell%20graphisch%20v1.png)
 
 
+
 ## Vorschlag 2
 Aggregate  
 DVP  
@@ -122,6 +123,10 @@ Benachrichtigung versucht zu benachrichtigen, prüft auch auf Timeout und meldet
 
 Die Aggregate und Top Entitäten sollten Zustände haben.  
 Oder zuerst alles in einen Mikroservice packen und dann sinnvoll abspalten.
+
+## Ablaufdiagramm
+
+![](Ablauf_Geschäftsprozess_Notlage_Beheben.png)
 
 ## Alter Stand
 ![](Domain-Model.svg)
