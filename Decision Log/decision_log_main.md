@@ -13,6 +13,19 @@ Noch keine Entscheidung getroffen.
 
 
 
+## 14.11.2018 Bezugsperson zur Bestätigung/Lösung einer Notlage 
+
+**Ausgangssituation:**  
+Aus dem fachlichen Kontext geht aktuell nicht hervor ob eine Notlage nur durch eine Bezugsperson bestätigt oder gelöst werden kann.
+
+**Grund:**  
+Es kann sinnvoll sein keinen Bezug zu Bezugsperson aufzubauen, da ggf. andere Dinge fähig sind eine Notlage zu lösen.
+
+**Entscheidung:**  
+Im aktuellen Kontext sind keine Systeme geplant und es kann sich kein Szenario vorgestellt werden, welches in Zukunft eine Rolle spielen können. Aus diesem Grund wird im ersten Wurf eine Bezugsperson benötigt um eine Notlage zu bestätigen/lösen.
+
+
+
 ## 01.11.2018   Anpassung Domain-Model
 
 **Ausgangssituation:**  
