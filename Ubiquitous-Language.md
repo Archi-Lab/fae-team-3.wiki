@@ -35,6 +35,11 @@ eine Person, die in eine Notlage geraten kann und auf die sich eine Notlage bezi
 eine Person, der eine oder mehrere BPs zugeordnet sind.
 
 ***
+**FA**
+
+*siehe:* Fachlicher Administrator
+
+***
 **Gelöst (gelöst)**
 
 Der Vorgang (Zustand), bei dem eine BP, angibt die Notlage einer DVP aufgelöst zu haben.
