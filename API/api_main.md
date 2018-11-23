@@ -4,9 +4,9 @@
 
 (Rechtsklick -> Ziel speichern unter)
 
-[download this](API.pdf)
+[API (PDF)](subfold/afilef.pdf)
 
-[API (PDF)](subtest-kann_mna_loschen/afilef.pdf)
+vers test 2 [API (PDF)](subfold/afilef)
 
 ## APIs MS-Notlage
 
