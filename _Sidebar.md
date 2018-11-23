@@ -1,7 +1,7 @@
 ### Sidebar  
 Hauptseite  
 
-Vorträge  [dat](Vortrag)
+Vorträge  
 
 Decision Log  
 
@@ -9,6 +9,6 @@ Ubiquious Language
 
 Domainen Modell  
 
-API  [api](Dateien/api_main)
+API  
 
 Dokumentation  
