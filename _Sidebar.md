@@ -1,5 +1,5 @@
 ### Sidebar  
-Hauptseite  
+[Hauptseite](Home)  
 
 [Vorträge](Vorträge_main)  
 
