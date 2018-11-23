@@ -7,7 +7,7 @@
 
 [Ubiquious Language](ub_language_main)  
 
-[Domainen Modell](domain_modell_main)  
+[Domain Model](domain_modell_main)  
 
 [API](api_main)  
 
