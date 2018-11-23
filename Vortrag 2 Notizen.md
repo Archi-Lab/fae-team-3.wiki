@@ -18,6 +18,16 @@ Data Supply ist ein Prozess, der im Hintergrund abläuft
 
 
 
+## Kern
+
+Core Domain: Kerngeschäft, abgrenzung zur Konkurenz
+
+Supportive Domain: Support
+
+Generic domain : Basis sachen, muss man haben
+
+
+
 asynchrone Kommunikation
 
 kein geteilter Zustand zwischen Services
