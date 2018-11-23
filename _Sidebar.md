@@ -1,14 +1,14 @@
 ### Sidebar  
 Hauptseite  
 
-[Vorträge](Vorträge)  
+[Vorträge](Vorträge_main)  
 
-Decision Log  
+[Decision Log](decision_log_main)  
 
-Ubiquious Language  
+[Ubiquious Language](ub_language_main)  
 
-Domainen Modell  
+[Domainen Modell](domain_modell_main)  
 
-API  
+[API](api_main)  
 
-Dokumentation  
+[Dokumentation](dokumentation_main)  
