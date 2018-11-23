@@ -4,7 +4,7 @@
 
 Zuerst liegt der Fokus auf der Team Architektur, danach wird die Software Architektur bestimmt.
 
-Teams haben intern alle Bereiche zu erledigen wie QA Analytics Frontend Backend, es gibt keine Unternehmensweiten Abteilungen dafür.
+Teams haben intern alle Bereiche zu erledigen wie QA Analytics Frontend Backend, es gibt keine Unternehmensweiten Abteilungen dafür..
 
 
 
