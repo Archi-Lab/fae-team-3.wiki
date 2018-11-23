@@ -1,7 +1,7 @@
 ### Sidebar  
-[Vorträge](Vorträge/Vortrag_Main)  
+[Vorträge](Vortrag/Vortrag_Main)  
 Sprache  
-Modell  
+[Modell](Modell/bkm)  
 Decision Log  
 Bilder  
 
@@ -9,4 +9,4 @@ Bilder
 
 44444444  
 
-[Domain Model](Vorträge/Vortrag_Main)
+[Domain Model](Vortrag/Vortrag_Main)
