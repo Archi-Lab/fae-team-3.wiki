@@ -4,7 +4,7 @@
 
 (Rechtsklick -> Ziel speichern unter)
 
-[API (PDF)](API/alteDaten/API-pdf.pdf)
+[API (PDF)](API/alteDaten/API-pdf)
 
 ## APIs MS-Notlage
 
