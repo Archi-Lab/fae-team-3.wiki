@@ -1,0 +1,100 @@
+# Ubiquitous Language
+
+------
+
+**Benachrichtigung**
+
+Das Objekt, das den State einer technischen Benachrichtigung zu jedem Kommunikationskanal, über den eine BP bezüglich einer Notlage benachrichtigt wird, festhält.
+
+------
+
+**Bestätigung (bestätigt)**
+
+Der Vorgang (Zustand) bei dem eine Bezugsperson (Client, die tatsächliche Person) angibt, die Benachrichtigung über eine Notlage erhalten zu haben.
+
+------
+
+**Bezugsperson**
+
+*siehe:* BP
+
+------
+
+**BP**
+
+(kurz für: Bezugsperson) Die Repräsentation einer realen Person (Client) die für eine oder mehrere DVPs, mit einer bestimmten Priorität, verantwortlich sein kann.
+
+------
+
+**Dementiell veränderte Person**
+
+*siehe:* DVP
+
+------
+
+**DVP**
+
+eine Person, die in eine Notlage geraten kann und auf die sich eine Notlage beziehen kann.
+
+------
+
+**Fachlicher Administrator**
+
+eine Person, der eine oder mehrere BPs zugeordnet sind.
+
+------
+
+**FA**
+
+*siehe:* Fachlicher Administrator
+
+------
+
+**Gelöst (gelöst)**
+
+Der Vorgang (Zustand), bei dem eine BP, angibt die Notlage einer DVP aufgelöst zu haben.
+
+------
+
+**Kommunikationskanal**
+
+Eine von einer oder mehreren von der BP gewünschte Übertragungsart, über die technische Benachrichtigungen an die entsprechende BP gesendet werden können.
+
+------
+
+**MS-...**
+
+Das Präfix "MS-" kennzeichnet einen Bounded Context (Microservice) in Abgrenzung zu eventuell gleich benannten Entitäten oder Value Objects (im Regelfall die Aggregate Roots).
+
+------
+
+**Nachricht**
+
+Die an eine Bezugspersonen gerichtete, von außen kommende Information bezüglich einer Notlage.
+
+------
+
+**Notlage**
+
+Eine nicht-lebensbedrohliche und nicht-kritische Situation, die aber trotzdem eine Ausnahmesituation ist, in der sich eine DVP befindet.
+
+------
+
+**Priorität**
+
+die Wichtigkeit, aus der die Reihenfolge erkannt wird, in der die einer DVP zugehörigen BPs benachrichtigt werden.
+
+------
+
+**technische Benachrichtigung**
+
+die technische Instanz einer Benachrichtigung, die an den Client gesendet wird.
+
+------
+
+**Verfügbarkeit**
+
+die Zeiträume, in denen eine BP während der Notlage einer DVP benachrichtigt werden kann.
+
+------
+
