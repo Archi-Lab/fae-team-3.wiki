@@ -14,11 +14,11 @@ Das umfasst folgende Aufgaben:
 
 ## Teammitglieder
 
-Tom Peetz
-Nils Hühn
-Florian Bornes
-Stephan Holste
-Samuel Bolle
+- Tom Peetz
+- Nils Hühn
+- Florian Bornes
+- Stephan Holste
+- Samuel Bolle
 
 ## Inhalt:
 
