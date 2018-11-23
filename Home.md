@@ -20,7 +20,7 @@ Unsere Domäne befasst sich mit der "Behebung einer Notlage". Das umfasst die fo
 - Hat die Bezugsperson die Situation überprüft?
 - Ist die Bezugsperson zuverlässig?
 
-### UseCases
+### Use cases
 - BP benachrichtigen , wenn mit DVP etwas nicht in Ordnung is.
 - Benachrichtigung bestätigen (als BP).
 - Wohlergehen der DVP bestätigen (als BP).
