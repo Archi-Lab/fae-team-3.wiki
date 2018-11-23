@@ -1,41 +1,110 @@
-## Vortrag 2 Notizen
+# REST-API Dokumentation
 
-Hier Nein
+## APIs
 
-Zuerst liegt der Fokus auf der Team Architektur, danach wird die Software Architektur bestimmt.
+(Rechtsklick -> Ziel speichern unter)
 
-Teams haben intern alle Bereiche zu erledigen wie QA Analytics Frontend Backend, es gibt keine Unternehmensweiten Abteilungen dafür..
+[API (PDF)](API/alteDaten/API-pdf)
 
+## APIs MS-Notlage
 
+------
 
-### Fundamentale Bereiche
+**URI:** /Notlage POST
 
-Vertikale Grenzen -> Autonome Teams
+```
+**Erwartet:**
 
-for each Data Ressource exactly one Service is responsible and owns it
+	DVP-ID
+	
+	Nachricht
+	
+**Antwort:**
 
-Data Supply ist ein Prozess, der im Hintergrund abläuft
+	URI Notlage
+```
 
+------
 
+**URI:** /Notlage/{id} GET
 
-## Kern
+```
+**Antwort:**
 
-Core Domain: Kerngeschäft, abgrenzung zur Konkurenz
+	Notlage
+	
+	URI Notlage
+```
 
-Supportive Domain: Support
+------
 
-Generic domain : Basis sachen, muss man haben
+**URI:** /Notlage/{id} POST
 
+```
+**Erwartet:**
 
+	Notlage
+	
+**Antwort:**
 
-asynchrone Kommunikation
+	URI Notlage
+```
 
-kein geteilter Zustand zwischen Services
+------
 
-jeder Service sollte mindestens in 2 Instanzen laufen.
+## APIs MS-BP
 
-eventual consistency und data dublication:
+------
 
-Ein Service sollte alle Daten haben, um seine Aufgabe zu erledigen. Dopplungen von Daten ist dabei legitim
+**URI:** /Benachrichtigung POST
 
-Services should not need to ask other services to fulfill a request.
+```
+**Erwartet:**
+
+	URI Notlage
+	
+**Antwort:**
+```
+
+------
+
+**URI:** /Bezugsperson POST
+
+```
+**Erwartet:**
+
+	BP
+	
+	zugehörige DVPs
+	
+	Kontaktdaten
+	
+**Antwort:**
+
+	URI Bezugsperson
+```
+
+------
+
+**URI:** /Bezugsperson/{id} GET
+
+```
+**Antwort:**
+
+	BP
+	
+	URI Bezugsperson
+```
+
+------
+
+**URI:** /Bezugsperson/{id} DELETE
+
+```
+**Antwort:**
+
+	BP (gelöschte)
+```
+
+------
+
