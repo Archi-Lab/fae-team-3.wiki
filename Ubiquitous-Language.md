@@ -1,21 +1,20 @@
 # Ubiquitous Language
 
 ***
-**Anfrage**
-
-Im Kontext BP, eine sich im Prozess der Bearbeitung befindliche Repräsentation einer Notlage
-***
 **Benachrichtigung**
 
-Der Vorgang bei dem von MS-Notlage die Kommunikation einer Nachricht an eine passenden BP bei MS-BP in Auftrag gegeben wird
-***
+Das Objekt, das den State einer technischen Benachrichtigung zu jedem Kommunikationskanal, über den eine BP bezüglich einer Notlage benachrichtigt wird, festhält.
+
+------
+
 **Bestätigung (bestätigt)**
 
-Der Vorgang (Zustand) bei dem eine Bezugsperson (Client, die tatsächliche Person) angibt die Benachrichtigung über eine Notlage erhalten zu haben
+Der Vorgang (Zustand) bei dem eine Bezugsperson (Client, die tatsächliche Person) angibt, die Benachrichtigung über eine Notlage erhalten zu haben.
 ***
 **Bezugsperson**
 
 *siehe:* BP
+
 ***
 **BP**
 
@@ -27,25 +26,52 @@ Der Vorgang (Zustand) bei dem eine Bezugsperson (Client, die tatsächliche Perso
 ***
 **DVP**
 
-Die Repräsentation einer Person die in eine Notlage geraten kann und auf die sich eine Nachricht beziehen kann
+eine Person, die in eine Notlage geraten kann und auf die sich eine Notlage beziehen kann.
+
+------
+
+**Fachlicher Administrator**
+
+eine Person, der eine oder mehrere BPs zugeordnet sind.
+
 ***
 **Gelöst (gelöst)**
 
-Der Vorgang (Zustand) bei dem eine Bezugsperson (Client, tatsächliche Person) angibt die Notlage einer DVP aufgelöst zu haben
+Der Vorgang (Zustand), bei dem eine BP, angibt die Notlage einer DVP aufgelöst zu haben.
 ***
 **Kommunikationskanal**
 
-Die von einer BP gewünschte Art eine Nachricht zu erhalten
+Eine von einer oder mehreren von der BP gewünschte Übertragungsart, über die technische Benachrichtigungen an die entsprechende BP gesendet werden können.
 ***
 **MS-...**
 
-Das Präfix "MS-" kennzeichnet einen Bounded Context (Microservice) in Abgrenzung zu eventuell gleich benannten Entitäten oder Value Objects (im Regelfall die Aggregate Roots)
+Das Präfix "MS-" kennzeichnet einen Bounded Context (Microservice) in Abgrenzung zu eventuell gleich benannten Entitäten oder Value Objects (im Regelfall die Aggregate Roots).
 ***
 **Nachricht**
 
-Die an eine Bezugspersonen gerichtete, von außen kommende, Information zu einer Notlage
+Die an eine Bezugspersonen gerichtete, von außen kommende Information bezüglich einer Notlage.
 ***
-**Notlage (Entität)**
+**Notlage**
 
-Eine Entität die den Zustand einer im System MS-Notlage erzeugten Notlage repräsentiert
+Eine nicht-lebensbedrohliche und nicht-kritische Situation, die aber trotzdem eine Ausnahmesituation ist, in der sich eine DVP befindet.
+
+------
+
+**Priorität**
+
+die Wichtigkeit, aus der die Reihenfolge erkannt wird, in der die einer DVP zugehörigen BPs benachrichtigt werden.
+
 ***
+
+**technische Benachrichtigung**
+
+die technische Instanz einer Benachrichtigung, die an den Client gesendet wird.
+
+------
+
+**Verfügbarkeit**
+
+die Zeiträume, in denen eine BP während der Notlage einer DVP benachrichtigt werden kann.
+
+------
+
