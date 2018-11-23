@@ -2,7 +2,7 @@
 [Vorträge](Vortrag/Vortrag_Main)  
 Sprache  
 [Modell](Modell/bkm)  
-Decision Log  
+[Decision Log](Decision Log/dl)
 Bilder  
 
 1234444   s  
