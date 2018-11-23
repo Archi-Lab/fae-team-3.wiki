@@ -1,7 +1,7 @@
 ### Sidebar  
 Hauptseite  
 
-Vorträge  
+[Vorträge](Vorträge)  
 
 Decision Log  
 
