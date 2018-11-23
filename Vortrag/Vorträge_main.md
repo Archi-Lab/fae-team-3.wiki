@@ -2,11 +2,12 @@
 
 Hier befinden sich die Zusammenfungen zu den Experten-Vorträgen.
 
-
-
-**[Vortrag Oliver Drotbohm am 02.11.2018](Kernpunkte Vortrag Oliver Drotbohm am 02.11.2018)**
-
-
+1. **[Vortrag Oliver Rest - Drotbohm am 02.11.2018](Kernpunkte Vortrag Rest Oliver Drotbohm am 02.11.2018)**
+2. **[Vortrag A competitive food retail architecture with microservices  - Ansgar Brauner - REWE digital am 16.11.2018](Kernpunkte Vortrag REWE Ansgar Brauner 16.11.2018)** 
+3. 3
+4. 4
+5. 5
+6. 6
 
 
 
