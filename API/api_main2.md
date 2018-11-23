@@ -1,6 +1,6 @@
 ## Vortrag 2 Notizen
 
-
+Hier Nein
 
 Zuerst liegt der Fokus auf der Team Architektur, danach wird die Software Architektur bestimmt.
 
