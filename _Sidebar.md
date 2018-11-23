@@ -1,6 +1,6 @@
 Sidebar
-Vorträge
-Sprache
-Modell
-Decision Log
-Bilder
+Vorträge  
+Sprache  
+Modell  
+Decision Log  
+Bilder  
