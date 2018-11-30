@@ -8,9 +8,6 @@
 
 vers test 2 [API (PDF)](files/afile.pdf)
 
-vers test 3 [API (PDF)](Archi-Lab/fae-team-3/wiki/API/subfold/afile.pdf)
-
-
 
 ## APIs MS-Notlage
 
