@@ -52,11 +52,13 @@ vorgegebenen Zeit gelesen wurde.
 ------
 
 **Benachrichtigung über Notlage abgelehnt**
+
 Internes Event welches angibt, ob die Bearbeitung einer Notlage durch eine benachrichtigte BP abgelehnt wurde.
 
 ------
 
 **Benachrichtigung über Notlage angenommen**
+
 Internes Event welches angibt, dass eine BP die über die Notlage benachrichtigt wurde diese nun bearbeitet.
 Es werden keine weiteren BP mehr informiert.
 Möglicherweise interessant für externe Domänen.
@@ -64,6 +66,7 @@ Möglicherweise interessant für externe Domänen.
 ------
 
 **Timeout: Bestätigung der Notlage**
+
 Ein internes Event, dass ausgelöst wird, falls eine benachrichtigte BP nicht innerhalb der vorgegebenen Zeit nach
 dem Event *Benachrichtigung wurde gelesen* aktiv auf die Notlage reagiert hat.
 
@@ -74,6 +77,7 @@ dem Event *Benachrichtigung wurde gelesen* aktiv auf die Notlage reagiert hat.
 ------
 
 **Notlage gelöst**
+
 Event wird durch unsere Domäne ausgelöst und signalisiert, dass eine Notlage durch eine BP behoben wurde.
 Event möglicherweise auch von Interesse für externe Domänen.
 
