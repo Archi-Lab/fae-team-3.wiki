@@ -3,10 +3,17 @@
 ![](Grafik-Events.jpg)
 
 ------
-  
-1: externes Event : neue Notlage
-2: f
+    
+1. externes Event -> neue Notlage  
+2. BP und N holen sich die infos
+3. Suchen und informieren von BPs sende Benachrichtigungen
+4. Benachrichtigung angenommen 
+5. event -> Notlage angenommen
+6. N holt sich infos uas dem Stream
+7. Notlage gelöst über die API
+8. event -> Notlage gelöst
 
+9. event -> BP Verfügbarkeit geändert
 
 ## Externe Events
 
