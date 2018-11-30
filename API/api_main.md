@@ -4,7 +4,7 @@
 
 (Rechtsklick -> Ziel speichern unter)
 
-[API (PDF)](/subfold/afile.pdf)
+[API (PDF)](API/subfold/afile.pdf)
 
 vers test 2 [API (PDF)](files/afile.pdf)
 
