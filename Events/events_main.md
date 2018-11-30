@@ -9,7 +9,7 @@
 3. Suchen und informieren von BPs sende Benachrichtigungen
 4. Benachrichtigung angenommen 
 5. event -> Notlage angenommen
-6. N holt sich infos uas dem Stream
+6. N holt sich infos aus dem Stream
 7. Notlage gelöst über die API
 8. event -> Notlage gelöst  
   
