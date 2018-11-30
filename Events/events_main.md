@@ -55,6 +55,8 @@ vorgegebenen Zeit gelesen wurde.
 
 Internes Event welches angibt, ob die Bearbeitung einer Notlage durch eine benachrichtigte BP abgelehnt wurde.
 
+Event zählt als *Bestätigung der Notlage*, d. h. es stopp den Timeout.
+
 ------
 
 **Benachrichtigung über Notlage angenommen**
@@ -62,6 +64,8 @@ Internes Event welches angibt, ob die Bearbeitung einer Notlage durch eine benac
 Internes Event welches angibt, dass eine BP die über die Notlage benachrichtigt wurde diese nun bearbeitet.
 Es werden keine weiteren BP mehr informiert.
 Möglicherweise interessant für externe Domänen.
+
+Event zählt als *Bestätigung der Notlage*, d. h. es stopp den Timeout.
 
 ------
 
