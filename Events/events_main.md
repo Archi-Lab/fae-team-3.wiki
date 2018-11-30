@@ -14,6 +14,8 @@
 8. event -> Notlage gelöst  
   
 A: event -> BP Verfügbarkeit geändert  
+B: extern -> neue Informationen  
+
 
 
 ## Externe Events
