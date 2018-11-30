@@ -3,6 +3,10 @@
 ![](Grafik-Events.jpg)
 
 ------
+  
+1: externes Event : neue Notlage
+2: f
+
 
 ## Externe Events
 
