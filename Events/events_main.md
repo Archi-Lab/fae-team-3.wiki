@@ -11,9 +11,9 @@
 5. event -> Notlage angenommen
 6. N holt sich infos uas dem Stream
 7. Notlage gelöst über die API
-8. event -> Notlage gelöst
-
-9. event -> BP Verfügbarkeit geändert
+8. event -> Notlage gelöst  
+  
+A. event -> BP Verfügbarkeit geändert
 
 ## Externe Events
 
