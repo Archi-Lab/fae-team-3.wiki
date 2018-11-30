@@ -2,11 +2,11 @@
 
 ------
 
-##Externe Events
+## Externe Events
 
 ------
 
-###MS-Notlage
+### MS-Notlage
 
 ------
 
@@ -17,7 +17,7 @@ Bezugsperson informiert werden muss.
 
 ------
 
-###MS-BP
+### MS-BP
 
 ------
 
@@ -28,11 +28,11 @@ für unsere Domäne von Interesse sind für unsere Domäne relevant.
 
 ------
 
-##Interne Events
+## Interne Events
 
 ------
 
-###MS-BP
+### MS-BP
 
 ______
 
@@ -69,7 +69,7 @@ dem Event *Benachrichtigung wurde gelesen* aktiv auf die Notlage reagiert hat.
 
 ------
 
-###MS-Notlage
+### MS-Notlage
 
 ------
 
