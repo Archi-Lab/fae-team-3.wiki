@@ -13,7 +13,8 @@
 **Notlage liegt vor**
 
 Event wird von externen Domänen generiert und informiert darüber, dass eine Notlage vorliegt, über die eine
-Bezugsperson informiert werden muss.
+Bezugsperson informiert werden muss. 
+Oder als Rest API call. Zum erzeugen.(POST)
 
 ------
 
