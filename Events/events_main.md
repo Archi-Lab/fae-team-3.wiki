@@ -13,8 +13,8 @@
 7. Notlage gelöst über die API
 8. event -> Notlage gelöst  
   
-A. event -> BP Verfügbarkeit geändert  
-B. extern -> neue Informationen  
+α: event-> BP Verfügbarkeit geändert  
+β: event, extern -> neue Informationen  
 
 
 
