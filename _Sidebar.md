@@ -5,7 +5,7 @@
 
 [Decision Log](decision_log_main)  
 
-[Ubiquious Language](ub_language_main)  
+[Ubiquitous Language](ub_language_main)  
 
 [Domain Model](domain_modell_main)  
 
