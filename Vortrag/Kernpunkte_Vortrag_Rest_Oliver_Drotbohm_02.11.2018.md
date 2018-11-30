@@ -29,4 +29,4 @@
 ## PDF Version
 (Rechtsklick -> Ziel speichern unter)
 
-[Kernaussagen (PDF)](Vortrag/Notizen/andere Daten/Vortrag-II-Stichpunkte.pdf)
+[Kernaussagen (PDF)](Vortrag/Notizen/andere_Daten/Vortrag-II-Stichpunkte.pdf)
