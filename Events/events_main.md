@@ -1,5 +1,7 @@
 # Events
 
+![](Grafik-Events.jpg)
+
 ------
 
 ## Externe Events
