@@ -25,3 +25,8 @@
 12. Das Abstraktionslevel einer API sollte ausreichend hoch sein um Domain Logik und Geschäftsprozesse zu modellieren, dadurch wird die Anwendung flexibel und Logik muss nicht in den Client repliziert werden. Eine API sollte sich fernerhin durch „evolvability“ auszeichnen um Änderungen implementieren zu können.
 
 13. Eine Zielvorstellung ist es eine API zu gestalten bei der ein Client neue Features „lernen“ kann ohne das er verändert werden müsste. Zusätzlich zu API‑Links soll der Client erfahren, welche Möglichkeiten es gibt weiter zu verfahren und diese Möglichkeiten dann dynamisch anbieten. (Hypermedia as the engine of Application state)
+
+## PDF Version
+(Rechtsklick -> Ziel speichern unter)
+
+[Kernaussagen (PDF)](Vortrag/Notizen/andere Daten/Vortrag-II-Stichpunkte.pdf)

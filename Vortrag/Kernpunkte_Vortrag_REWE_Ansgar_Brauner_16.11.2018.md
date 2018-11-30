@@ -16,3 +16,8 @@
 14. Damit die Kernprinzipien eingehalten werden gibt es Leitlinien für die Teams, welche beachtet werden müssen, jedoch so abstrakt sind, dass sie die Freiheit der Teams nur gering einschränken, solche die beachtet werden sollten, gegen welche in begründeten Ausnahmefällen jedoch verstoßen werden kann und solche die den Status von Empfehlungen haben.
 15. Die Leitlinien bestehen aus mehreren Bestandteilen jeweils für die gewünschten Designziele (Vertikale Grenzen, Dezentralisierung), die Architekturprinzipien (Autonomy, Automation, Communication) und Guides (wie wird Authentisierung gemacht, wie werden REST-APIs aufgebaut, wie funktioniert asynchrone Kommunikation, usw.)
 16. Jeder Service sollte immer über alle Daten verfügen die er für die Erfüllung seiner Aufgaben benötigt. Es sollte nicht erforderlich sein bei anderen Services nachzufragen.
+
+## PDF Version
+(Rechtsklick -> Ziel speichern unter)
+
+[Kernaussagen (PDF)](Vortrag/Notizen/andere Daten/Vortrag-I-Stichpunkte.pdf)
