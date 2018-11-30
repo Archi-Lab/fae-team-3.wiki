@@ -4,11 +4,11 @@
 
 (Rechtsklick -> Ziel speichern unter)
 
-[API (PDF)](subfold/afilef.pdf)
+[API (PDF)](subfold/afile.pdf)
 
 vers test 2 [API (PDF)](/files/afile.pdf)
 
-vers test 3 [API (PDF)](Archi-Lab/fae-team-3/wiki/API/subfold/afilef.pdf)
+vers test 3 [API (PDF)](Archi-Lab/fae-team-3/wiki/API/subfold/afile.pdf)
 
 
 
