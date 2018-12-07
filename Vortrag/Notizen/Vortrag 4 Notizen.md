@@ -90,6 +90,8 @@ Topik ist event queue. hat partitionen. keys sdni aufsteigend konsistent
 
 Log compaction ->only the most recent version stays, all others get removed.
 
+Es ist aufwenig, ein topic zu betreiben.  sparmsam.
+
 ### Producer
 
 Only one content produces one topic
