@@ -1,63 +1,112 @@
-## Vortrag 3 Notizen
+## Vortrag 4 Notizen
 
-### Hardware:
+Nur synchron schlecht. langsam und brüchig
 
-+ Hardware
-+ OS
-+ Netzwerk / Internet
-+ Speicher
-+ Strom und Kühlung
-+ Physisches Hosting
-+ Testumgebung im Rechenzentrum
+### Widerstandsfähig 
 
-### Software
+problem sind chains of services. ein ausfall kann einen ganzen request zerstören. das kostet zeit
 
-+ Software Stack
-+ Konfgiurierungen
-+ Sicherheit
-+ Networking Permissions
-+ firewall / intenet access
-+ Monitoring Neustart Alerts  Probleme
+mitigations:
 
-### Operativng Service
+- retry
+- timeout
+- fallback
+- circuit breaker
 
-+ Provisioning (Bereitstellen 7 Beschaffen)
-+ Change Management  Verwalten
-+ Backup Restore
-+ Management (Patch)
-+ Support (Neues System ändern) (Service)
+Es ist nicht Perfromadn, solche ketten zu bauen, kostet viel Zeit.
 
-### History
+mitigations:
 
-+ Bare Metal 
-+ virtual maschine ?
-+ virtual private cloud 
-+ Container
-+ Orchestrated Cluster
+- paralleliseriung
+- chaching
 
-on demand  vs on demand
+### Lösung
 
-### Container
+Daten selber verwalten. Dann sind keine weiteren anfragen nötig. kann asynchron stattfinden.
 
-Infrastruktur -> Host OS -> Docker -> APPS
+## Events
 
-1 Prozessbaum pro Container
+Besteht logisch aus 2 Teilen:
 
+- Domain Entity
+- State change
 
+functional objekt describes domain change.
 
-Lade image runter und fusioniere es mit eigenem image.
+a vehicle for DB replication
 
-Gleiches image für test und Deploy
+Jedes event hat eine eigene id.
 
-Devops : CI Pipeline
+Weiterer Inhalt:
 
-Orchestrated: viele Container und dessen Management.
+- Key
+- Version
+- time
+- type
+- payload
 
-Kubernetes: potentiell neuer Standart
+Keine Deltas, immer komplette Entity (Bei event streaming/sourcing könnte man deltas nutzen)
 
-Es fungiert als Schnittstelle und verbidnung zwischen allen Sachen, und sorgt für ausgeglichene Performance und Lastverteilung und Datentransfer. Managment aller Computer.
+Man kann alles behalten, oder nach einer gewissen zeit löschen aus der queue. 
 
-Kann lokal und in cloud eingesetzt werden.
+Ein event ersetzt ein get. und ist kein Befehl.
 
-Ein Service aufruf sieht nach Außen gleich aus, auch wenn mehrere Instanzen laufen.
+REST muss weiterhin existerien. und wird genutzt für befehle und dergleichen.
+
+### Probleme
+
+event muss self contained sein. (keine REST links in events)
+
+transaktional vollständig, also unabhänigkeit von der reihenfolge der events.
+
+nach jedem event soll das system in einem konsistenten state sein,.
+
+vollständige verarbeitung der events.
+
+only true facts must be published, meaning, only saved existing data. 
+
+erst verarbeiten, dann ein commit ok senden.
+
+wenn unter element entities sich ändenr, sollte die root komplett publizierd werden.
+
+eventual consistency, time critical data.
+
+bei time sensitive stuff: > no events, direkt calls so correkt data exists definetly.
+
+API sollte von anfang an komplett definiert werden.
+
+### Kafka
+
+schnell, ausfallsicher, open source
+
+### 4 API
+
+- Producer
+- Consumer
+- Stream
+- Connect
+
+Topik ist event queue. hat partitionen. keys sdni aufsteigend konsistent
+
+Log compaction ->only the most recent version stays, all others get removed.
+
+### Producer
+
+Only one content produces one topic
+
+Neu publizieren der gesammten topic sollte möglich sein, auf befehl, falls kafka ausfällt.
+
+producer has to make shure, the message got delivered and write the commit.
+
+### CONSUMER
+
+Idempotent. reconsume all events from beginning, also to build copy data base.
+
+manual commit after prozessing of an event.
+
+error repository for all problem events. muss regelmäßig kontrolliert werden. womöglich mit anderen teams reden.
+
+events können auch öfters zugestellt werden können,  mit key value store könnte man das mitigieren
+
+jede instanz sollte jede message bearbeitung können.s
 
