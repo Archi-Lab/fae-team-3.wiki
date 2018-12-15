@@ -1,4 +1,4 @@
-#Kernaussagen aus Sebastian Gauders Vortrag am 07.12.2018
+# Kernaussagen aus Sebastian Gauders Vortrag am 07.12.2018
 1) Motivation zur Einführung einer MS basierten Architektur, nicht nur, weil MS gerade „in“ sind, sondern um schnelles Wachstum zu ermöglichen, indem große Probleme in kleine, handhabbare, Teilprobleme zerlegt werden.
 
 2) *„Eventing“* stellt eine gute Methode dar, um die Abhängigkeiten zwischen den verschiedenen MS in allen Stadien (Entwicklung, Deployment, Betrieb) möglichst gering zu halten.
