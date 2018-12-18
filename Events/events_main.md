@@ -2,6 +2,8 @@
 
 ![](Grafik-Events.jpg)
 
+![](Grafik-Events-2.jpg)
+
 ------
     
 1. externes Event -> neue Notlage  
