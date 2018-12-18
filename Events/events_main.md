@@ -1,6 +1,6 @@
 # Events
 
-![](Grafik-Events.jpg)
+![](Grafik-Events.png)
 
 ![](Grafik-Events-2.jpg)
 
