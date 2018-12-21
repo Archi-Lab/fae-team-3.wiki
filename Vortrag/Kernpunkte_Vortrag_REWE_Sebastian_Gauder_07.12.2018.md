@@ -29,7 +29,7 @@
 
     ◦ Events ersetzen immer nur „GET“. Sie stellten nur da, was passiert ist und können daher niemals eine „Aufforderung etwas zu tun“ darstellen.
 
-    ◦ Events bieten keine *„eventual consistency“* und eignen sich nicht für zeitkritische Datenflüsse oder generell Abläufe für die ein bestimmter Fluss erforderlich ist.
+    ◦ Events bieten maximal *„eventual consistency“* und eignen sich nicht für zeitkritische Datenflüsse oder generell Abläufe für die ein bestimmter Fluss erforderlich ist.
 
     ◦ Services müssen Events idempotent verarbeiten und damit rechnen, dass Nachrichten mehrfach zugestellt werden.
         
