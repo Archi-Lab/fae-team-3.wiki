@@ -6,10 +6,6 @@
 
 [API (PDF)](API/subfold/afile.pdf)
 
-vers test 2 [API (PDF)](files/afile.pdf)
-
-[test_anders](API/subfold/api_test_test)
-
 
 ## APIs MS-Notlage
 

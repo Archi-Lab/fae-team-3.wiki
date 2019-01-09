@@ -1,100 +1,47 @@
-# Ubiquitous Language
+# UI Planung
 
 ------
 
-**Benachrichtigung**
+Aufhabe:
 
-Das Objekt, das den State einer technischen Benachrichtigung zu jedem Kommunikationskanal, über den eine BP bezüglich einer Notlage benachrichtigt wird, festhält.
+Erarbeiten Sie auf dieser Basis einen groben Entwurf des UIs (oder der UI-Bestandteile) für Ihre Sub domäne. 
 
-------
 
-**Bestätigung (bestätigt)**
 
-Der Vorgang (Zustand) bei dem eine Bezugsperson (Client, die tatsächliche Person) angibt, die Benachrichtigung über eine Notlage erhalten zu haben.
 
-------
 
-**Bezugsperson**
+Es werden Nachrichten an dei Bp gesendet. Diese Informieren darüber, dass eine Notlage vorliegt.
 
-*siehe:* BP
+Diese Benachrichtigung beinhaltet den Namen der betroffenen DVP, sowie einen Link zu der Web-Oberfläche.
 
-------
+Diese Web-Oberfläche stellt das UI dar.
 
-**BP**
+Funktional sollen Status Informationen abrufbar sein, welche über den Zustand der DVP und der Notlage informieren. Weihterhin soll es möglich sein, dass sich eine BP als "Zuständig" einträgt, undmeldet, wenn die Notlage behoben ist.
 
-(kurz für: Bezugsperson) Die Repräsentation einer realen Person (Client) die für eine oder mehrere DVPs, mit einer bestimmten Priorität, verantwortlich sein kann.
+Zusätzlich soll eine Chatfunktion nutzbar sein, mit der sich alle BPs austauschen können in Bbezug zu der DVP.
 
-------
+Das UI benötigt somit Funktionen von den MS Notlage und BP. 
 
-**Dementiell veränderte Person**
+Die Backends stellen nur Funktionen bereit und keine eigenen Ui Komponenten.
 
-*siehe:* DVP
 
-------
 
-**DVP**
+Der fachliche Administrator erhält ein eigenes Ui. Hier wird die gesamte Oberfläche vom FA-MS bereit gestellt. Der FA kann bezogen auf eine Bp dessen Zuverlässigkeit abfragen. Die Ausgabe erfolgt in Form einer Liste.
 
-eine Person, die in eine Notlage geraten kann und auf die sich eine Notlage beziehen kann.
 
-------
 
-**Fachlicher Administrator**
+Der MS BP stellt ein eigenes UI bereit für BPs. Hier können die BPs ihre Verfügbarkeiten eintragen und abändern. Dies erfolgt in Form eines Kalenders.
 
-eine Person, der eine oder mehrere BPs zugeordnet sind.
 
-------
 
-**FA**
+### Notlage UI:
 
-*siehe:* Fachlicher Administrator
+![](notlage-ui.png)
 
-------
+### BP UI:
 
-**Gelöst (gelöst)**
+![](bp-ui.png)
 
-Der Vorgang (Zustand), bei dem eine BP, angibt die Notlage einer DVP aufgelöst zu haben.
+### FA UI:
 
-------
-
-**Kommunikationskanal**
-
-Eine von einer oder mehreren von der BP gewünschte Übertragungsart, über die technische Benachrichtigungen an die entsprechende BP gesendet werden können.
-
-------
-
-**MS-...**
-
-Das Präfix "MS-" kennzeichnet einen Bounded Context (Microservice) in Abgrenzung zu eventuell gleich benannten Entitäten oder Value Objects (im Regelfall die Aggregate Roots).
-
-------
-
-**Nachricht**
-
-Die an eine Bezugspersonen gerichtete, von außen kommende Information bezüglich einer Notlage.
-
-------
-
-**Notlage**
-
-Eine nicht-lebensbedrohliche und nicht-kritische Situation, die aber trotzdem eine Ausnahmesituation ist, in der sich eine DVP befindet.
-
-------
-
-**Priorität**
-
-die Wichtigkeit, aus der die Reihenfolge erkannt wird, in der die einer DVP zugehörigen BPs benachrichtigt werden.
-
-------
-
-**technische Benachrichtigung**
-
-die technische Instanz einer Benachrichtigung, die an den Client gesendet wird.
-
-------
-
-**Verfügbarkeit**
-
-die Zeiträume, in denen eine BP während der Notlage einer DVP benachrichtigt werden kann.
-
-------
-
+![](fa-ui.png)
