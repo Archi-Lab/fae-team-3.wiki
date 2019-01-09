@@ -36,12 +36,12 @@ Der MS BP stellt ein eigenes UI bereit für BPs. Hier können die BPs ihre Verf�
 
 ### Notlage UI:
 
-![](notlage-ui.png)
+![](/UI Planung/notlage-ui.png)
 
 ### BP UI:
 
-![](bp-ui.png)
+![](/UI Planung/bp-ui.png)
 
 ### FA UI:
 
-![](fa-ui.png)
+![](/UI Planung/fa-ui.png)
