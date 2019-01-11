@@ -7,7 +7,22 @@ Aufgabe:
 Erarbeiten Sie auf dieser Basis einen groben Entwurf des UIs (oder der UI-Bestandteile) für Ihre Sub domäne. 
 
 Allgemein sind alle UIs Teil eines Frontends, eines großen Frontend Programms, bezogen auf das ganze Projekt.
-Es gibt verlinkungen zum hauptmenü von jeder UI Komponente.
+Es gibt Verlinkungen zum Hauptmenü von jeder UI Komponente. 
+Die UI Komponenten sind Komplette Webseiten, auf die Verlinkt werden kann vom hauptmenü.
+
+Es gibt 4 Komponenten
+1: Notlage:
+Diese Seite informiert über die Vorliegende Notlage. Die Seite kann nur über einen speziellen Link erreihct wernde, der den Bps zugesendet wird.
+Es werden Funtkionalitäten der MSs Notlage und BP benötigt. Diese werden über Rest-Aufrufe verwendet.
+Zusätzlich zum Inhalt des Bildes soll auhc eine Karte angezeigt werden, wlehce die Position der DVP anzeigt und, wenn angebracht, die zurückgelegte Route. Dazu muss auf Inhalte der Domain Teams "Ungewöhnlihce Route" und "Ungewöhnliches Verhalten" zugegriffen werden.
+Weiterhin gibt es eine Chatfunktion. Der Verlauf wird nicht gespeichert.
+
+2: BP Kalender
+
+3: BP Kommunikationskanäle
+
+4: Fachliche Administration
+
 Es gibt ein Frontend für Informaitonen über Notlagen.
 
 
