@@ -7,6 +7,7 @@ Aufgabe:
 Erarbeiten Sie auf dieser Basis einen groben Entwurf des UIs (oder der UI-Bestandteile) für Ihre Sub domäne. 
 
 Allgemein sind alle UIs Teil eines Frontends, eines großen Frontend Programms, bezogen auf das ganze Projekt.
+Es gibt verlinkungen zum hauptmenü von jeder UI Komponente.
 Es gibt ein Frontend für Informaitonen über Notlagen.
 
 
