@@ -17,7 +17,7 @@
 
 [UI](ui_main)  
 
-[Dokumentation](dokumentation_main)  
+[Weitere Aufgaben](weitere_aufgaben_main)  
 
 [Tutorial](tutorial_main)  
 
