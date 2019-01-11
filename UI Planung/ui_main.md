@@ -6,6 +6,10 @@ Aufgabe:
 
 Erarbeiten Sie auf dieser Basis einen groben Entwurf des UIs (oder der UI-Bestandteile) für Ihre Sub domäne. 
 
+Allgemein sind alle UIs Teil eines Frontends, eines großen Frontend Programms, bezogen auf das ganze Projekt.
+Es gibt ein Frontend für Informaitonen über Notlagen.
+
+
 BP auhc kommunikationskanäle einstellen.
 dann Notlage  Map mit Rotue und Position soweit möglich.
 Vlt. alles als pages in einer großen Frotned App als bereitgestellte unterteile. Sub Webseiten.
