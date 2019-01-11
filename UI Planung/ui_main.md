@@ -8,49 +8,34 @@ Erarbeiten Sie auf dieser Basis einen groben Entwurf des UIs (oder der UI-Bestan
 
 Allgemein sind alle UIs Teil eines Frontends, eines großen Frontend Programms, bezogen auf das ganze Projekt.
 Es gibt Verlinkungen zum Hauptmenü von jeder UI Komponente. 
-Die UI Komponenten sind Komplette Webseiten, auf die Verlinkt werden kann vom hauptmenü.
-
-Es gibt 4 Komponenten
-1: Notlage:
-Diese Seite informiert über die Vorliegende Notlage. Die Seite kann nur über einen speziellen Link erreihct wernde, der den Bps zugesendet wird.
-Es werden Funtkionalitäten der MSs Notlage und BP benötigt. Diese werden über Rest-Aufrufe verwendet.
-Zusätzlich zum Inhalt des Bildes soll auhc eine Karte angezeigt werden, wlehce die Position der DVP anzeigt und, wenn angebracht, die zurückgelegte Route. Dazu muss auf Inhalte der Domain Teams "Ungewöhnlihce Route" und "Ungewöhnliches Verhalten" zugegriffen werden.
-Weiterhin gibt es eine Chatfunktion. Der Verlauf wird nicht gespeichert.
-
-2: BP Kalender
-
-3: BP Kommunikationskanäle
-
-4: Fachliche Administration
-
-Es gibt ein Frontend für Informaitonen über Notlagen.
-
-
-BP auhc kommunikationskanäle einstellen.
-dann Notlage  Map mit Rotue und Position soweit möglich.
-Vlt. alles als pages in einer großen Frotned App als bereitgestellte unterteile. Sub Webseiten.
-
-
-
-Es werden Nachrichten an die Bps gesendet. Diese informieren darüber, dass eine Notlage vorliegt.
-
-Diese Benachrichtigung beinhaltet den Namen der betroffenen DVP, sowie einen Link zu der Web-Oberfläche.
-
-Diese Web-Oberfläche stellt das UI dar.
-
-Funktional sollen Status Informationen abrufbar sein, welche über den Zustand der DVP und der Notlage informieren. Weihterhin soll es möglich sein, dass sich eine BP als "Zuständig" einträgt, und meldet, wenn die Notlage behoben ist.
-
-Zusätzlich soll eine Chatfunktion nutzbar sein, mit der sich alle BPs austauschen können in Bezug zu der DVP.
-
-Das UI benötigt somit Funktionen von den MSs Notlage und BP. 
-
+Die UI Komponenten sind Komplette Webseiten, auf die Verlinkt werden kann vom Hauptmenü.
+Übergeordnet muss eine andere Domaine für die Verwaltung der Berechtigungnen und Login Daten zuständig sein.
 Die Backends stellen nur Funktionen bereit und keine eigenen Ui Komponenten.
 
+  
+Es gibt 4 Komponenten  
+1: Notlage  
+Diese Seite informiert über die Vorliegende Notlage. Die Seite kann nur über einen speziellen Link erreihct wernde, der den Bps zugesendet wird.
+Es werden Funtkionalitäten der MSs Notlage und BP benötigt. Diese werden über Rest-Aufrufe verwendet.
+Es werden Nachrichten an die Bps gesendet. Diese informieren darüber, dass eine Notlage vorliegt.
+Diese Benachrichtigung beinhaltet den Namen der betroffenen DVP, sowie einen Link zu der Web-Oberfläche.
+Funktional sollen Status Informationen abrufbar sein, welche über den Zustand der DVP und der Notlage informieren. Weihterhin soll es möglich sein, dass sich eine BP als "Zuständig" einträgt, und meldet, wenn die Notlage behoben ist.
 
-Der fachliche Administrator erhält ein eigenes Ui. Hier wird die gesamte Oberfläche vom FA-MS bereit gestellt. Der FA kann bezogen auf eine Bp dessen Zuverlässigkeit abfragen. Die Ausgabe erfolgt in Form einer Liste.
+Zusätzlich zum Inhalt des Bildes soll auhc eine Karte angezeigt werden, wlehce die Position der DVP anzeigt und, wenn angebracht, die zurückgelegte Route. Dazu muss auf Inhalte der Domain Teams "Ungewöhnliche Route" und "Ungewöhnliches Verhalten" zugegriffen werden.
+Weiterhin gibt es eine Chatfunktion. Der Verlauf wird nicht gespeichert.
+  
+2: BP Kalender  
+Hier wird nur der Ms BP benötigt. Es gibt keine weiteren Abhängigkeiten. Andere MSs können über Rest Aufrufe oder die published Events alle Informationen über die verfpgbarkeit der BP erlangen.  Es werden keine fertigen Komponenten bereitgestellt. Es werden keine weiteren Aspekte von anderen MSs verwendet.
+Es kann zum Hauptmenü zurück navigiert werden.
+  
+3: BP Kommunikationskanäle  
+Hier wird nur der Ms BP benötigt. Es gibt keine weiteren Abhängigkeiten. Hier können die BPs ihre Kommunikationskanäle mit Kontaktdaten konfigurieren.
+Es kann zum Hauptmenü zurück navigiert werden.
+  
+4: Fachliche Administration  
+Hier wird nur der MS Fachlicher Administrator benötigt. Es werden keine weiteren MSs benötigt.
+Der FA kann die Zuverlässigketien der BPs abrufen.
 
-
-Der MS BP stellt ein eigenes UI bereit für BPs. Hier können die BPs ihre Verfügbarkeiten eintragen und abändern. Dies erfolgt in Form eines Kalenders.
 
 
 ### Notlage UI:
