@@ -1,4 +1,4 @@
-# Entscheidung: „Microservices“ vs. „wohlstrukturierter Monolith“
+# Aufgabe für 18.01.19 Entscheidung: „Microservices“ vs. „wohlstrukturierter Monolith“
 
 ## Argumente aus der Diskussion
 
