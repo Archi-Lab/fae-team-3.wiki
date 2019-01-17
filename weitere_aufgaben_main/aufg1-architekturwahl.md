@@ -45,47 +45,60 @@ zu b) für unsere Subdomäne ist viel interne Netzwerkkommunikation zwischen den
 => spricht eher für einen Monolithen
 
 zu c) Nutzung von Technologiestack stellt Mehraufwand dar (Docker, Kafka, theoretisch Kubernetes).
+
 => spricht eher für einen Monolithen
 
 zu d) Nutzung von ohnehin erforderlichem Technologiestack erlaubt automatisiertes Monitoring
 => kein Nachteil bei Einsatz MS
 
 zu e) Vorteil nicht relevant
+
 => kein Vorteil Monolith in unserem Anwendungsfall
 
 zu f) Strenge Transaktionalität in unserer Domäne nicht erforderlich
+
 => kein Vorteil Monolith
 
 zu g) Die zu erwartende Last liegt nicht in einem Bereich der umfangreiche Skalierbarkeit erfordert
+
 => kein Vorteil MS
 
 zu h) Da es sich um ein Opensource Projekt handeln soll ist es von Vorteil wenn es selbst auf Opensource aufbaut (Aufbau Monolith auf OSS sollte ebenfalls möglich sein)
+
 => Kein klarer Vorteil MS
 
 zu i) Tendenziell problematisch. MS könnten hier helfen, es kommt aber auf die Disziplin des Teams an.
+
 => leichter Vorteil für MS
 
 zu j) Unsere Subdomäne wurde nochmals unterteilt, jedoch wäre dies vermutlich nicht zwingend erforderlich (größe der Subdomäne).
+
 => leichter Vorteil für MS
 
 zu k) wird von uns in unserer Subdomäne genutzt
+
 => klarer Vorteil MS
 
 zu l) In unserer Domäne liegen nur wenig organisatorische Rahmenbedingungen vor die abgebildet werden könnten.
+
 => kein klarer Vorteil MS
 
 zu m) wenn das Projekt weitergegeben wird ist die Auswahl der zur Verfügung stehenden Experten die es übernehmen könnten größer
+
 => klarer Vorteil MS
 
 zu n) Relevanz für unsere Domäne nicht unmittelbar ersichtlich
+
 => kein klarer Vorteil MS
 
 zu o) kleines Datenmodell für uns von Vorteil, weniger Aufwand zur Abstimmung
+
 => Vorteil für MS
 
 Zusätzliche Annahmen:
 
 Der Umfang unseres Bounded Context ist relativ gering und die einzelnen Funktionalitäten sind untereinander eng verbunden.
+
 => spricht eher für einen Monolithen
 
 ### Fazit für unsere Domäne
