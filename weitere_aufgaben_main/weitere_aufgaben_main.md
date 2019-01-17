@@ -9,7 +9,7 @@ Entscheidung bezüglich Architekturwahl.
 
 ### Antwort:
 
-[Lösung](aufg1-architekturwahl.md)
+[Lösung](aufg1-architekturwahl)
 
 
 
