@@ -16,13 +16,13 @@ Verfügbarkeit Kalender Whitelist
 Verfügbarkeit Kalender Blacklist und Whitelist bearbeitbares Formular  
   
 ### Notlage:  
-Liste aller aktiven Notlagen in bezug zu einer BP  (Vermerk: Link zu der UI  Diskussion)
-Informationen zu einer spezifischen Notlage
-Aktionsmöglichkeiten zu einer Notlage
-Chatfunktion zu einer speziellen Notlage (Vermerk: Wie umsetzen)
-
-
-
+Liste aller aktiven Notlagen in bezug zu einer BP  (Vermerk: Link zu der UI  Diskussion)  
+Informationen zu einer spezifischen Notlage  
+Aktionsmöglichkeiten zu einer Notlage  
+Chatfunktion zu einer speziellen Notlage (Vermerk: Wie umsetzen)  
+  
+  
+  
 ## Version mit getrennten Seiten
 Allgemein sind alle UIs Teil eines Frontends, eines großen Frontend Programms, bezogen auf das ganze Projekt.
 Es gibt Verlinkungen zum Hauptmenü von jeder UI Komponente. 
