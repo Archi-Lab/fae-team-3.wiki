@@ -5,7 +5,7 @@
 ## Version mit Fragmenten  
 ### FA:   
 Liste aller BPs. (Suchfragment)  
-Informaitonen zu einer spezifischen BP  
+Informationen zu einer spezifischen BP  
 Wert der Zuverlässigkeit  
   
 ### BP:  
