@@ -2,10 +2,28 @@
 
 ------
 
-Aufgabe:
+## Version mit Fragmenten  
+### FA:   
+Liste aller BPs. (Suchfragment)  
+Informaitonen zu einer spezifischen BP  
+Wert der Zuverlässigkeit  
+  
+### BP:  
+Liste aller Kommunikationskanäle  
+Formular zum bearbeiten von Kommunikationskanälen  
+Verfügbarkeit Kalender Blacklist  
+Verfügbarkeit Kalender Whitelist  
+Verfügbarkeit Kalender Blacklist und Whitelist bearbeitbares Formular  
+  
+### Notlage:  
+Liste aller aktiven Notlagen in bezug zu einer BP  (Vermerk: Link zu der UI  Diskussion)
+Informationen zu einer spezifischen Notlage
+Aktionsmöglichkeiten zu einer Notlage
+Chatfunktion zu einer speziellen Notlage (Vermerk: Wie umsetzen)
 
-Erarbeiten Sie auf dieser Basis einen groben Entwurf des UIs (oder der UI-Bestandteile) für Ihre Sub domäne. 
 
+
+## Version mit getrennten Seiten
 Allgemein sind alle UIs Teil eines Frontends, eines großen Frontend Programms, bezogen auf das ganze Projekt.
 Es gibt Verlinkungen zum Hauptmenü von jeder UI Komponente. 
 Die UI Komponenten sind Komplette Webseiten, auf die Verlinkt werden kann vom Hauptmenü.
