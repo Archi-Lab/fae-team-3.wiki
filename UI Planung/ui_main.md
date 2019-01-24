@@ -15,7 +15,7 @@ Die Backends stellen nur Funktionen bereit und keine eigenen Ui Komponenten.
   
 Es gibt 4 Komponenten  
 1: Notlage  
-Diese Seite informiert über die Vorliegende Notlage. Die Seite kann nur über einen speziellen Link erreihct wernde, der den Bps zugesendet wird.
+Diese Seite informiert über die Vorliegende Notlage. Die Seite kann nur über einen speziellen Link erreicht werdeb, der den Bps zugesendet wird.
 Es werden Funtkionalitäten der MSs Notlage und BP benötigt. Diese werden über Rest-Aufrufe verwendet.
 Es werden Nachrichten an die Bps gesendet. Diese informieren darüber, dass eine Notlage vorliegt.
 Diese Benachrichtigung beinhaltet den Namen der betroffenen DVP, sowie einen Link zu der Web-Oberfläche.
