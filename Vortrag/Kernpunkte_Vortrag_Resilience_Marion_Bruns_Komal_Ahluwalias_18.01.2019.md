@@ -39,3 +39,8 @@
     ◦ Eskalationspläne
 
 8) Stuff happens – Deal with it/Automate as much as possible/Implement only what you need
+
+## PDF Version
+(Rechtsklick -> Ziel speichern unter)
+
+[Kernaussagen (PDF)](Vortrag/Notizen/andere_Daten/Vortrag-VII-Stichpunkte.pdf)

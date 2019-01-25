@@ -84,3 +84,8 @@ m) Technologieunabhängigkeit erlaubt flexiblere Auswahl von erforderlicher Expe
 n) Risiko das sich legacy Software und Technologie ansammelt, für die später keine Experten mehr zur Verfügung stehen ist geringer
 
 o) Möglichkeit eines kleineren unabhängigeren Datenmodells
+
+## PDF Version
+(Rechtsklick -> Ziel speichern unter)
+
+[Kernaussagen (PDF)](Vortrag/Notizen/andere_Daten/Vortrag-VI-Stichpunkte.pdf)
