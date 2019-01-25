@@ -46,3 +46,29 @@ Tests von Fragmenten werden einfacher - Integrationstests aufgrund komplexerer L
 
 DUC unterstützt beim A/B Testen (Ähnlich Feature Toggles mit Testgruppen)
 
+***
+
+zu viele Entwickler in einem Repo -> Frontends aufspalten
+
+independent Micropages -> starke Kopplung, zuviele Abhängigkeite, Konsistenzprobleme -> nicht gut
+
+content fragments; dynamisches Inkluden (Templates/Rezepte als Basis) -> gute Lösung
+
+Stick to HTML as much as possible
+
+keep it simple
+
+Routing der Anfragen durch zentralen Service, aber limitierung der Tiefe mach Sinn (performance)
+
+Performance metric Time to first byte -> beachten
+
+custom Sachen für performancekritische Komponenten
+
+fragmente, streaming (übertragen der Seite bevor sie komplett fertig ist), caching, no locking, distributed parsing
+
+passed fragments are chached (nur fragmente nicht includes, da diese dynamisch sein können); aggresive strategie
+
+MS sind ein Invenstment und Resourcenintensiv, für größere Unternehmen sinnvoller
+
+Kerngedanke: Skalierung von Ressourcen (Teams), nicht nur die Performance
+
