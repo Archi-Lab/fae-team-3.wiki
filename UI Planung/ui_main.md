@@ -114,8 +114,7 @@ Würde aus unserer Sicht sinn machen
 	->Bereitstellen eines UI-Fragments um Verfügbarkeiten in einen Kalender einzutragen
 		->Kein Unabhängiges UI da die Daten fachlich stark an unsere Domäne gebunden sind.
 			keine allgemeinen Termine in dem Kalender sondern nur auf Verfügbarkeit(Blacklist, Whitelist) ausgerichtet
-	
-	„Ungewöhnliche Route draußen" ist führend
+	->„Ungewöhnliche Route draußen" ist führend
 	->Nutzen einer UI-Fragements zum darstellen einer Karte
 		->Allgemeines Problem in mehreren BoundedContexts
 
