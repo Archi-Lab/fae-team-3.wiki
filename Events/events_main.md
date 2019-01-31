@@ -30,10 +30,16 @@ origin kann "ungewöhnliche Route" und "ungewöhnliches Verhalten" sein.
 
 
 BP Verfügbarkeit:  
-
-
-
-
+Kafka Topic: BPMeta.t  
+  
+  
+Dies hier sit nur das grobe Konzept, was auf dem Kafka Topik gepostet werden soll.  
+  
+bp_id  
+bp_id_ext  
+kontaktdaten  
+anwesenheitList  
+kommunikationskanalList  
   
   
    
