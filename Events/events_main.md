@@ -4,21 +4,25 @@
 Notlage  
 Kafka Topic: Notlage.t  
   
-  
+`
 {  
-"notlageId":1,  
-"dvp":{"dvpID":1442},  
-"status":"IN_BEARBEITUNG",  
-"origin":"ungeRou",  
-"idOrigin":"4",  
-"geloest":false,  
-"bestaetigt":false,  
-"extraData":{"data":"zusatz Info"},  
-"offen":true,  
-"notlageBestaetigung":{"istBestaetigt":false,"notlageBestaetigungid":null},  
-"notlageLoesung":{"istGeloest":false,"notlageLoesungid":null}  
+  "notlageId":1,  
+  "dvp":
+      {"dvpID":1442},  
+  "status":"IN_BEARBEITUNG",  
+  "origin":"ungeRou",  
+  "idOrigin":"4",  
+  "geloest":false,  
+  "bestaetigt":false,  
+  "extraData":
+      {"data":"zusatz Info"},  
+  "offen":true,  
+  "notlageBestaetigung":
+      {"istBestaetigt":false,"notlageBestaetigungid":null},  
+  "notlageLoesung":
+      {"istGeloest":false,"notlageLoesungid":null}  
 }  
-  
+` 
 
 
 
