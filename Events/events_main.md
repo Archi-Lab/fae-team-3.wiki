@@ -1,8 +1,10 @@
 # Events  
 
-### Erzuegte Events:  
+### Erzeugte Events:  
 Notlage  
-
+Kafka Topic: Notlage.t  
+  
+  
 {  
 "notlageId":1,  
 "dvp":{"dvpID":1442},  
@@ -26,11 +28,11 @@ BP Verfügbarkeit:
 
 
 
-
-
-
-
-
+  
+  
+   
+### Kafka Eevent Struktur  
+  
 ![](Grafik-Events.png)
 
 ![](Grafik-Events-2.jpg)
