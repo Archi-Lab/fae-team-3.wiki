@@ -31,7 +31,7 @@ BP Verfügbarkeit:
   
   
    
-### Kafka Eevent Struktur  
+### Kafka Event Struktur  
   
 ![](Grafik-Events.png)
 
