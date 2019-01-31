@@ -4,7 +4,7 @@
 Notlage  
 Kafka Topic: Notlage.t  
   
-`
+
 {  
   "notlageId":1,  
   "dvp":
@@ -22,7 +22,7 @@ Kafka Topic: Notlage.t
   "notlageLoesung":
       {"istGeloest":false,"notlageLoesungid":null}  
 }  
-` 
+
 
 
 
