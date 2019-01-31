@@ -3,14 +3,16 @@
 ### Erzeugte Events:  
 Notlage  
 Kafka Topic: Notlage.t  
+origin kann "ungewöhnliche Route" und "ungewöhnliches Verhalten" sein.    
   
+
 ```json
 {  
   "notlageId":1,  
   "dvp":
       {"dvpID":1442},  
   "status":"IN_BEARBEITUNG",  
-  "origin":"ungeRou",  
+  "origin":"ungewöhnliches Verhalten",  
   "idOrigin":"4",  
   "geloest":false,  
   "bestaetigt":false,  
