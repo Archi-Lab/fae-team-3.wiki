@@ -14,6 +14,12 @@ Der Vorgang (Zustand) bei dem eine Bezugsperson (Client, die tatsächliche Perso
 
 ------
 
+**Ablehnung (abgelehnt)**
+
+Der Vorgang (Zustand) bei dem eine Bezugsperson (Client, die tatsächliche Person) angibt, die Benachrichtigung über eine Notlage erhalten zu haben, diese aber nicht lösen kann und ablehnt.
+
+------
+
 **Bezugsperson**
 
 *siehe:* BP
