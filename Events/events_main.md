@@ -130,10 +130,16 @@ MS-BP nutzt die API "Notlage lösen" des MS-Notlage, um mitzuteilen, dass eine N
 
 **Version 1**
 
-![](Grafik-Events-2.jpg)
+![](Grafik-Events.jpg)
 
 ------
 
 **Version 2**
+
+![](Grafik-Events-2.jpg)
+
+------
+
+**Version 3**
 
 ![](Grafik-Events.png)
