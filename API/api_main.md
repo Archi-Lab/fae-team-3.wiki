@@ -5,6 +5,11 @@
 (Rechtsklick -> Ziel speichern unter)
 
 [API (PDF)](API/subfold/afile.pdf)
+  
+  
+### Zustände
+  ![Zustände](SMD.png)
+ 
 
 
 ## APIs MS-Notlage
