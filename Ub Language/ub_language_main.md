@@ -75,6 +75,7 @@ Das Präfix "MS-" kennzeichnet einen Bounded Context (Microservice) in Abgrenzun
 ------
 
 **Nachricht**
+  
 Informationen um eine Notlage zu erzeugen.  
 Beinhaltet DVP id und die Id des Herkunftevents  
 
