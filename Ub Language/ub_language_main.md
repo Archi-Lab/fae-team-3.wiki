@@ -40,13 +40,13 @@ Der Vorgang (Zustand) bei dem eine Bezugsperson (Client, die tatsächliche Perso
 
 **DVP**
 
-eine Person, die in eine Notlage geraten kann und auf die sich eine Notlage beziehen kann.
+Eine Person, die in eine Notlage geraten kann und auf die sich eine Notlage beziehen kann.
 
 ------
 
 **Fachlicher Administrator**
 
-eine Person, der eine oder mehrere BPs zugeordnet sind.
+Eine Person, welche die Bezugspersonen nach ihrer Verlässlichkeit bewertet.
 
 ------
 
@@ -64,10 +64,15 @@ Der Vorgang (Zustand), bei dem eine BP, angibt die Notlage einer DVP aufgelöst 
 
 **Kommunikationskanal**
 
-Eine von einer oder mehreren von der BP gewünschte Übertragungsart, über die technische Benachrichtigungen an die entsprechende BP gesendet werden können.
+Eine von einer oder mehreren von der BP gewünschte Übertragungsarten, über die technische Benachrichtigungen an die entsprechende BP gesendet werden können.
 
 ------
 
+**Status**
+
+Der Zustand, den eine Notlage haben kann. Dieser kann "offen", "bestätigt" und "gelöst" sein.
+
+------
 **MS-...**
 
 Das Präfix "MS-" kennzeichnet einen Bounded Context (Microservice) in Abgrenzung zu eventuell gleich benannten Entitäten oder Value Objects (im Regelfall die Aggregate Roots).
@@ -77,8 +82,7 @@ Das Präfix "MS-" kennzeichnet einen Bounded Context (Microservice) in Abgrenzun
 **Nachricht**
   
 Informationen um eine Notlage zu erzeugen.  
-Beinhaltet DVP id und die Id des Herkunftevents  
-
+Beinhaltet DVP Id und die Id des Herkunft-Events.  
 
 ------
 
@@ -90,19 +94,19 @@ Eine nicht-lebensbedrohliche und nicht-kritische Situation, die aber trotzdem ei
 
 **Priorität**
 
-die Wichtigkeit, aus der die Reihenfolge erkannt wird, in der die einer DVP zugehörigen BPs benachrichtigt werden.
+Die Wichtigkeit, aus der die Reihenfolge erkannt wird, in der die einer DVP zugehörigen BPs benachrichtigt werden.
 
 ------
 
-**technische Benachrichtigung**
+**Technische Benachrichtigung**
 
-die technische Instanz einer Benachrichtigung, die an den Client gesendet wird.
+Die technische Instanz einer Benachrichtigung, die an den Client(BP) gesendet wird.
 
 ------
 
 **Verfügbarkeit**
 
-die Zeiträume, in denen eine BP während der Notlage einer DVP benachrichtigt werden kann.
+Die Zeiträume, in denen eine BP während der Notlage einer DVP benachrichtigt werden kann.
 
 ------
 
