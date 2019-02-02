@@ -43,13 +43,6 @@ kommunikationskanalList
 
 ### Kafka Event Struktur (Version 4, aktuell)
 
-Änderung zu Version 3:
-
-- Benennung angepasst.
-    - Topic Bezeichnung mit anderen Teams abgeglichen
-- Notlage bestätigen API hinzugefügt
-- BP konsumiert BP-Core Daten statt FA 
-
 ![](Grafk-Events-19-02-02.png)
 
 ------
@@ -178,3 +171,13 @@ MS-BP nutzt die API "Notlage lösen" des MS-Notlage, um mitzuteilen, dass eine N
 - Legende hinzugefügt.
 
 ![](Grafik-Events.png)
+
+**Version 4**
+Änderung zu Version 3:
+
+- Benennung angepasst.
+    - Topic Bezeichnung mit anderen Teams abgeglichen
+- Notlage bestätigen API hinzugefügt
+- BP konsumiert BP-Core Daten statt FA 
+
+Abbildung s.o.
