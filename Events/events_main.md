@@ -4,7 +4,7 @@
 Notlage  
 Kafka Topic: Notlage.t  
 origin kann "ungewöhnliche Route" und "ungewöhnliches Verhalten" sein.    
-  
+
 
 ```json
 {  
@@ -31,23 +31,25 @@ origin kann "ungewöhnliche Route" und "ungewöhnliches Verhalten" sein.
 
 BP Verfügbarkeit:  
 Kafka Topic: BPMeta.t  
-  
-  
+
+
 Dies hier sit nur das grobe Konzept, was auf dem Kafka Topik gepostet werden soll.  
-  
+
 bp_id  
 bp_id_ext  
 kontaktdaten  
 anwesenheitList  
 kommunikationskanalList  
+
   
-  
-   
+
 ### Kafka Event Struktur  
-  
+
 ![](Grafik-Events.png)
 
 ![](Grafik-Events-2.jpg)
+
+![](Grafk-Events-19-02-02.png)
 
 ------
 
