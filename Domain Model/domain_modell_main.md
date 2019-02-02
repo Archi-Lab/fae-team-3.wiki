@@ -111,4 +111,7 @@ Kleinere Anpassungen an Value Objects und Entities vorgenommen.
 **Version 4**
 
 Vorgehen:    
-Bounded Contexte festgelegt.  
+Externe Domänen in Modell eingefügt.  
+Services werden nicht mehr als API verstanden.  
+Services spiegeln Aktionsfluss wider und nicht API-Calls oder Events.
+Notlage um Status erweitert, siehe [Zustandsdiagramm](api_main).  

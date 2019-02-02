@@ -1,4 +1,5 @@
-Entscheidungen, die das Eventing betreffen, finden Sie [hier](events_main).
+Entscheidungen, die das Eventing betreffen, finden Sie [hier](events_main).  
+Verschiedene Versionen des Domain Models finden Sie [hier](domain_modell_main).
 
 ## 23.11.2018 Auslagerung Benachrichtigung in einen eigenen Microservice 
 **Ausgangssituation:**  
@@ -26,19 +27,7 @@ Es kann sinnvoll sein keinen Bezug zu Bezugsperson aufzubauen, da ggf. andere Di
 Im aktuellen Kontext sind keine Systeme geplant und es kann sich kein Szenario vorgestellt werden, welches in Zukunft eine Rolle spielen können. Aus diesem Grund wird im ersten Wurf eine Bezugsperson benötigt um eine Notlage zu bestätigen/lösen.   
 *Update:  
 Das bedeutet nicht, dass ein Bezugsperson Teil des Notlagen MS ist. Hiermit ist gemeint, dass ausschließlich eine Bezugsperson einen Link auf die API zum Lösen bzw. Bestätigen einer Notlage erhält.
-
-
-## 01.11.2018   Anpassung Domain-Model
-
-**Ausgangssituation:**  
-
-**Grund:**  
-
-
-**Entscheidung:**  
-
-
-
+  
 ## 07.11.2018   Anpassung Domain-Model
 
 **Ausgangssituation:**  

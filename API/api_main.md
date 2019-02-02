@@ -1,18 +1,60 @@
 # REST-API Dokumentation
 
+Anhand des Zustandsdiagramms wurden folgende APIs für die Microservices identifiziert und konstruiert.  
+
+### Zustände
+
+Das Zustandsdiagramm beschreibt die Zustände und Zustandsübergänge die die Objekte in den einzelnen Kontexten annehmen können.
+
+  ![Zustände](SMD.png)
+
 ## APIs
 
-(Rechtsklick -> Ziel speichern unter)
+Folgende APIs wurden identifiziert und realisiert. Nach der Umstellung auf Eventing werden aktuell nur noch folgende APIs benötigt:  
 
-[API (PDF)](API/subfold/afile.pdf)
+------
+
+**URI:** /Notlage/{id}/Bestaetigen PUT
+
+```
+**Erwartet:**
+
+	BP
+	
+**Antwort:**
+
+	Ressource Notlage  
+	Link /Notlage/{id}/Loesen  
+	Link self  
+```
+
+------
+
+**URI:** /Notlage/{id}/Loesen PUT
+
+```
+**Erwartet:**
+
+	BP
+	
+**Antwort:**
+
+	Ressource Notlage   
+	Link self  
+```
+
+------
+
+Vollständigkeitshalber existieren weitere APIs, deren Funktionalität durch Event-Streams abgedeckt wird. Für eine höhere Ausfallsicherheit existieren für alle Zustandsübergänge API-Aufrufe, auch wenn alle, bis auf die zwei oben beschriebenen, im Normalfall nicht verwendet werden sollten.
+
+![](APIs.png)
+
   
-  
-### Zustände
-  ![Zustände](SMD.png)
- 
 
 
-## APIs MS-Notlage
+## Version 1
+
+**APIs MS-Notlage**
 
 ------
 
@@ -58,7 +100,7 @@
 
 ------
 
-## APIs MS-BP
+**APIs MS-BP**
 
 ------
 
