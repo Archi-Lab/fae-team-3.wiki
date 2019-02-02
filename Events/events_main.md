@@ -47,7 +47,7 @@ kommunikationskanalList
 
 ------
 
-## Externe Events
+## Externe Event-Streams
 
 ------
 
@@ -84,11 +84,11 @@ Der MS-FA prüft, ob Informationen des Events relevant sind.
 
 ------
 
-## Interne Events
+## Interne Event-Streams
 
 ------
 
-### MS-Notlage
+### Notlage-Topic
 
 ------
 
@@ -100,7 +100,7 @@ Dieses Event wird auch für Änderungen an der Notlage genutzt.
 
 ------
 
-### MS-Bezugsperson / MS-BP
+### BP Kontext BeN-Topic
 
 ------
 
@@ -112,7 +112,7 @@ MS-BP generiert bei Änderung an einer Bezugsperson ein Event, auf das der MS-FA
 
 **API-CALL: Bezugsperson hat eine Notlage bestätigt und schickt sich an, diese zu lösen**
 
-MS-BP nutzt die API "Notlage bestätigen" des MS-Notlage, um mitzugteilen, dass eine Notlage bestätigt wurde.
+MS-BP nutzt die API "Notlage bestätigen" des MS-Notlage, um mitzuteilen, dass eine Notlage bestätigt wurde.
 
 ------
 
