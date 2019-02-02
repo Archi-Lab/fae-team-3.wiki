@@ -14,6 +14,12 @@ Der Vorgang (Zustand) bei dem eine Bezugsperson (Client, die tatsächliche Perso
 
 ------
 
+**Ablehnung (abgelehnt)**
+
+Der Vorgang (Zustand) bei dem eine Bezugsperson (Client, die tatsächliche Person) angibt, die Benachrichtigung über eine Notlage erhalten zu haben, diese aber nicht lösen kann und ablehnt.
+
+------
+
 **Bezugsperson**
 
 *siehe:* BP
@@ -34,13 +40,13 @@ Der Vorgang (Zustand) bei dem eine Bezugsperson (Client, die tatsächliche Perso
 
 **DVP**
 
-eine Person, die in eine Notlage geraten kann und auf die sich eine Notlage beziehen kann.
+Eine Person, die in eine Notlage geraten kann und auf die sich eine Notlage beziehen kann.
 
 ------
 
 **Fachlicher Administrator**
 
-eine Person, der eine oder mehrere BPs zugeordnet sind.
+Eine Person, welche die Bezugspersonen nach ihrer Verlässlichkeit bewertet.
 
 ------
 
@@ -58,10 +64,15 @@ Der Vorgang (Zustand), bei dem eine BP, angibt die Notlage einer DVP aufgelöst 
 
 **Kommunikationskanal**
 
-Eine von einer oder mehreren von der BP gewünschte Übertragungsart, über die technische Benachrichtigungen an die entsprechende BP gesendet werden können.
+Eine von einer oder mehreren von der BP gewünschte Übertragungsarten, über die technische Benachrichtigungen an die entsprechende BP gesendet werden können.
 
 ------
 
+**Status**
+
+Der Zustand, den eine Notlage haben kann. Dieser kann "offen", "bestätigt" und "gelöst" sein.
+
+------
 **MS-...**
 
 Das Präfix "MS-" kennzeichnet einen Bounded Context (Microservice) in Abgrenzung zu eventuell gleich benannten Entitäten oder Value Objects (im Regelfall die Aggregate Roots).
@@ -69,32 +80,60 @@ Das Präfix "MS-" kennzeichnet einen Bounded Context (Microservice) in Abgrenzun
 ------
 
 **Nachricht**
-
-Die an eine Bezugspersonen gerichtete, von außen kommende Information bezüglich einer Notlage.
+  
+Informationen um eine Notlage zu erzeugen.  
+Beinhaltet DVP Id und die Id des Herkunft-Events.  
 
 ------
 
 **Notlage**
-
+  
 Eine nicht-lebensbedrohliche und nicht-kritische Situation, die aber trotzdem eine Ausnahmesituation ist, in der sich eine DVP befindet.
 
 ------
 
 **Priorität**
 
-die Wichtigkeit, aus der die Reihenfolge erkannt wird, in der die einer DVP zugehörigen BPs benachrichtigt werden.
+Die Wichtigkeit, aus der die Reihenfolge erkannt wird, in der die einer DVP zugehörigen BPs benachrichtigt werden.
 
 ------
 
-**technische Benachrichtigung**
+**Technische Benachrichtigung**
 
-die technische Instanz einer Benachrichtigung, die an den Client gesendet wird.
+Die technische Instanz einer Benachrichtigung, die an den Client(BP) gesendet wird.
 
 ------
 
 **Verfügbarkeit**
 
-die Zeiträume, in denen eine BP während der Notlage einer DVP benachrichtigt werden kann.
+Die Zeiträume, in denen eine BP während der Notlage einer DVP benachrichtigt werden kann.
 
 ------
 
+**Zuverlässigkeit**
+
+Die Zuverlässigkeit zeigt an, wie oft eine BP die Notlage angenommen und gelöst, bzw. nicht gelöst hat.
+
+------
+
+## Services
+
+------
+
+**MS-Notlage**
+
+Der Microservice, der für die Notlagen und Notlagen-Events zuständig ist.
+
+------
+
+**MS-FachlicherAdministrator**
+
+Der Microservice, der dem FA die Möglichkeit bietet, die Zuverlässigkeit einer BP zu kontrollieren.
+
+------
+
+**MS-BP**
+
+Der Microservice, der sich um das Benachrichtigen einer BP kümmert.
+
+------

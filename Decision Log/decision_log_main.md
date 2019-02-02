@@ -1,5 +1,3 @@
-# Decision Log
-
 ## 23.11.2018 Auslagerung Benachrichtigung in einen eigenen Microservice 
 **Ausgangssituation:**  
 Aktuell wird die Funktion der technischen Benachrichtigung als Teil des Microservice BP gesehen.
@@ -49,3 +47,15 @@ Aus unserer Sicht hat die Benachrichtigung keinerlei Identität. Es sollte über
 **Entscheidung:**   
 
 Es wurde sich für die Einordnung der Benachrichtigung unter dem Aggregateroot Notlage entschieden.
+
+
+## 01.11.2018 Auswerten von Eigenschaften unterschiedlicher Notlagen 
+**Ausgangssituation:**  
+Es gibt unterschiedlichste Microservices, die das Erzeugen von Notlagen anstoßen müssen. Die unterschiedlichen Services verfügen über unterschiedliche Gründe, die zum Erzeugen einer Notlage führen. Die Ursachen einer Notlage müssen den jeweiligen Bezugspersonen mitgeteilt werden, sodass eine Bezugsperson eine Notlage auch lösen kann. 
+Ist es sinnvoll die Gründe auszuwerten um der Bezugsperson sinnvolle, strukturierte Detailnformationen mitteilen zu können?
+
+**Grund:**  
+Aus unserer Sicht ist eine solche Auswertung nicht gut. Es würde dafür sorgen, dass keine lose Kopplung mehr existiert. Ein erweitern der Domäne um einen neuen Service würde dafür sorgen, dass eine Änderung im Microservice Notlage durchgeführt werden muss.
+
+**Entscheidung:**  
+Es wird ein generische Variante im Microservice Notlage verwendet. Der Microservice, der eine Notlage erkannt hat,  muss die mitzuteilenden Daten für die Bezugsperson aufbereitet.

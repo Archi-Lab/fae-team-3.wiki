@@ -1,37 +1,20 @@
 # Weitere Aufgaben
 
-
-
-## Aufgabe 1
-
 ### Aufgabe:
+
 Entscheidung bezüglich Architekturwahl.
 
 ### Antwort:
 
 [Lösung](aufg1-architekturwahl)
 
+------
 
+### Fragen an Krankenkasse:
 
-## Aufgabe 2
-
-### Aufgabe:
-
-
+Welche Fragen haben wir nach dem Workshop mit den Sozialarbeiten an den Auftraggeber (Krankenkasse)?
 
 ### Antwort:
 
-
-
-## Aufgabe 3
-
-### Aufgabe:
-
-
-
-### Antwort:
-
-
-
-
+[Fragen an KK(Auftraggeber)](fragen_an_fach)
 
