@@ -2,7 +2,7 @@
 
 ------
 
-## Version mit Fragmenten  
+## Neue Version mit Fragmenten  
 ### FA:   
 Liste aller BPs. (Suchfragment)  
 Informationen zu einer spezifischen BP  
@@ -23,7 +23,7 @@ Chatfunktion zu einer speziellen Notlage (Vermerk: Wie umsetzen)
   
   
   
-## Version mit getrennten Seiten
+## Alte Version
 Allgemein sind alle UIs Teil eines Frontends, eines großen Frontend Programms, bezogen auf das ganze Projekt.
 Es gibt Verlinkungen zum Hauptmenü von jeder UI Komponente. 
 Die UI Komponenten sind Komplette Webseiten, auf die Verlinkt werden kann vom Hauptmenü.
