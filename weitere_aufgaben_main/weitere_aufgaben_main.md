@@ -10,7 +10,7 @@ Entscheidung bezüglich Architekturwahl.
 
 ------
 
-### Aufgabe:
+### Fragen an Krankenkasse:
 
 Welche Fragen haben wir nach dem Workshop mit den Sozialarbeiten an den Auftraggeber (Krankenkasse)?
 
