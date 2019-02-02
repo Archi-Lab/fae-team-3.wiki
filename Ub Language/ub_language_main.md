@@ -82,7 +82,7 @@ Beinhaltet DVP id und die Id des Herkunftevents
 ------
 
 **Notlage**
-
+  
 Eine nicht-lebensbedrohliche und nicht-kritische Situation, die aber trotzdem eine Ausnahmesituation ist, in der sich eine DVP befindet.
 
 ------
