@@ -12,7 +12,6 @@ Das Zustandsdiagramm beschreibt die Zustände und Zustandsübergänge die die Ob
 
 Folgende APIs wurden identifiziert und realisiert. Nach der Umstellung auf Eventing werden aktuell nur noch folgende APIs benötigt:  
 
-
 ------
 
 **URI:** /Notlage/{id}/Bestaetigen PUT
@@ -46,13 +45,13 @@ Folgende APIs wurden identifiziert und realisiert. Nach der Umstellung auf Event
 
 ------
 
+Vollständigkeitshalber existieren weitere APIs, deren Funktionalität durch Event-Streams abgedeckt wird. Für eine höhere Ausfallsicherheit existieren für alle Zustandsübergänge API-Aufrufe, auch wenn alle, bis auf die zwei oben beschriebenen, im Normalfall nicht verwendet werden sollten.
 
+![](APIs.png)
 
-[API (PDF)](API/subfold/afile.pdf)
   
-  
 
- 
+
 ## Version 1
 
 **APIs MS-Notlage**
