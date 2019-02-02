@@ -1,4 +1,4 @@
-# Domain Model
+# Domain Model (Version 4, aktuell)
 
 ![](Domain-Model.png)
 
@@ -72,19 +72,43 @@ Services:
 
 **Version 1**
 
-![](181026_Domain-Model-1.png)
+![](181026_Domain-Model-1.png)  
 
-Probleme:  
-Erster Versuch, die Domaine aufzuspalten.  
-Value bjetks und Entites idenitfiziert, Roots identifiziert und Aggregate Roots spezifiziert.
+Vorgehen:    
+Erster Versuch die Domäne aufzuspalten.  
+Value Objects und Entities, Aggregates identifiziert und Roots spezifiziert.
+Im ersten Schritt sollte jeder Aggregate-Root einem Microservice entsprechen.
+Services(DDD) wurden nicht berücksichtigt.  
+
 ------
 
 **Version 2**
 
 ![](181101_Domain-Model-1.png)
 
+ 
+
+Vorgehen:    
+Erster Versuch Services in das Modell zu integrieren.  
+Modell um Repositories erweitert.  
+Überarbeitung des Domänenschnitts. Benachrichtigung wird Teil der Notlage, da ein Value Object kein Root sein kann. Benachrichtigung ist Teil einer Notlage.
+
 ------
 
 **Version 3**
 
 ![](181107_Domain-Model-1.png)
+
+
+Vorgehen:    
+Bounded Contexte festgelegt.  
+Services zu Contexten zugeordnet und als API interpretiert(da Aussage vom "Rest beyond the obvious"-Vortrag).  
+Benachrichtigung umformuliert in Anfrage und in BP verschoben, da sich eine Anfrage immer an eine BP richtet.  
+"BP abgleichen" und "Fachlicher Admin abgleichen" als Service(DDD) hinzugefügt, da Informationen außerhalb unserer Domäne liegen. "Notlage annehmen (von außen)" als Service hinzugefügt, da andere Domänen die Gegebenheit für eine Notlage erzeugen.  
+DVP Entity unter BP hinzugefügt, da BPs und DVPs einander zugeordnet werden müssen.  
+Kleinere Anpassungen an Value Objects und Entities vorgenommen.
+
+**Version 4**
+
+Vorgehen:    
+Bounded Contexte festgelegt.  
