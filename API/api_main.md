@@ -1,14 +1,57 @@
 # REST-API Dokumentation
 
+Anhand des Zustandsdiagramms wurden folgende APIs für die Microservices identifiziert und konstruiert.  
+
+### Zustände
+
+Das Zustandsdiagramm beschreibt die Zustände und Zustandsübergänge die die Objekte in den einzelnen Kontexten annehmen können.
+
+  ![Zustände](SMD.png)
+
 ## APIs
+
+Folgende APIs wurden identifiziert und realisiert. Nach der Umstellung auf Eventing werden aktuell nur noch folgende APIs benötigt:  
+
+
+------
+
+**URI:** /Notlage/{id}/Bestaetigen PUT
+
+```
+**Erwartet:**
+
+	BP
+	
+**Antwort:**
+
+	Ressource Notlage  
+	Link /Notlage/{id}/Loesen  
+	Link self  
+```
+
+------
+
+**URI:** /Notlage/{id}/Loesen PUT
+
+```
+**Erwartet:**
+
+	BP
+	
+**Antwort:**
+
+	Ressource Notlage   
+	Link self  
+```
+
+------
 
 (Rechtsklick -> Ziel speichern unter)
 
 [API (PDF)](API/subfold/afile.pdf)
   
   
-### Zustände
-  ![Zustände](SMD.png)
+
  
 
 
