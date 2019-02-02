@@ -98,3 +98,30 @@ die Zeiträume, in denen eine BP während der Notlage einer DVP benachrichtigt w
 
 ------
 
+**Zuverlässigkeit**
+
+Die Zuverlässigkeit zeigt an, wie oft eine BP die Notlage angenommen und gelöst, bzw. nicht gelöst hat.
+
+------
+
+## Services
+
+------
+
+**MS-Notlage**
+
+Der Microservice, der für die Notlagen und Notlagen-Events zuständig ist.
+
+------
+
+**MS-FachlicherAdministrator**
+
+Der Microservice, der dem FA die Möglichkeit bietet, die Zuverlässigkeit einer BP zu kontrollieren.
+
+------
+
+**MS-BP**
+
+Der Microservice, der sich um das Benachrichtigen einer BP kümmert.
+
+------
