@@ -74,6 +74,9 @@ Services:
 
 ![](181026_Domain-Model-1.png)
 
+Probleme:  
+Erster Versuch, die Domaine aufzuspalten.  
+Value bjetks und Entites idenitfiziert, Roots identifiziert und Aggregate Roots spezifiziert.
 ------
 
 **Version 2**
