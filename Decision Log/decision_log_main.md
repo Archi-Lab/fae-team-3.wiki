@@ -1,3 +1,5 @@
+Entscheidungen die das Eventing betreffen finden Sie hier.
+
 ## 23.11.2018 Auslagerung Benachrichtigung in einen eigenen Microservice 
 **Ausgangssituation:**  
 Aktuell wird die Funktion der technischen Benachrichtigung als Teil des Microservice BP gesehen.
