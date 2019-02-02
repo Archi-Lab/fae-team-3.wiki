@@ -1,6 +1,6 @@
 # Weitere Aufgaben
 
-### Aufgabe:
+### Aufgabe für 18.01.19 Entscheidung: „Microservices“ vs. „wohlstrukturierter Monolith“
 
 Entscheidung bezüglich Architekturwahl.
 
