@@ -7,8 +7,9 @@ Es ist angedacht, die Funktion ggf. in eigenen eigenen Microservice auszulagern.
 Es kann sinnvoll sein die Funktion auszulagern, da es als eine technischer Dienst gesehen werden kann und keine Kontaktpunkte mit dem Microservice Bezugsperson vermeidlich vorliegen.
 
 **Entscheidung:**  
-Noch keine Entscheidung getroffen.
-*Update: Wird im Rahmen des Projektes nicht mehr umgesetzt.
+Noch keine Entscheidung getroffen.  
+*Update:  
+Wird im Rahmen des Projektes nicht mehr umgesetzt.
 
 
 ## 14.11.2018 Bezugsperson zur Bestätigung/Lösung einer Notlage 
@@ -20,8 +21,8 @@ Aus dem fachlichen Kontext geht aktuell nicht hervor ob eine Notlage nur durch e
 Es kann sinnvoll sein keinen Bezug zu Bezugsperson aufzubauen, da ggf. andere Dinge fähig sind eine Notlage zu lösen.
 
 **Entscheidung:**  
-Im aktuellen Kontext sind keine Systeme geplant und es kann sich kein Szenario vorgestellt werden, welches in Zukunft eine Rolle spielen können. Aus diesem Grund wird im ersten Wurf eine Bezugsperson benötigt um eine Notlage zu bestätigen/lösen.
-*Update:
+Im aktuellen Kontext sind keine Systeme geplant und es kann sich kein Szenario vorgestellt werden, welches in Zukunft eine Rolle spielen können. Aus diesem Grund wird im ersten Wurf eine Bezugsperson benötigt um eine Notlage zu bestätigen/lösen.   
+*Update:  
 Das bedeutet nicht, dass ein Bezugsperson Teil des Notlagen MS ist. Hiermit ist gemeint, dass ausschließlich eine Bezugsperson einen Link auf die API zum Lösen bzw. Bestätigen einer Notlage erhält.
 
 
