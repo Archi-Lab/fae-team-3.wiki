@@ -46,7 +46,7 @@ Folgende APIs wurden identifiziert und realisiert. Nach der Umstellung auf Event
 
 ------
 
-(Rechtsklick -> Ziel speichern unter)
+
 
 [API (PDF)](API/subfold/afile.pdf)
   
@@ -101,7 +101,7 @@ Folgende APIs wurden identifiziert und realisiert. Nach der Umstellung auf Event
 
 ------
 
-## APIs MS-BP
+**APIs MS-BP**
 
 ------
 
