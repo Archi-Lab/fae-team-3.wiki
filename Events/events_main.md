@@ -1,9 +1,9 @@
 # Events  
 
 ### Erzeugte Events:  
-Notlage  
+Notlage Topic:  
 Kafka Topic: Notlage.t  
-origin kann "ungewöhnliche Route" und "ungewöhnliches Verhalten" sein.    
+"idOrigin" ist die ID des Events, aus dem wir die Notlage generiert haben. Diese sollte eine UUID sein.  
 
 
 ```json
@@ -11,8 +11,7 @@ origin kann "ungewöhnliche Route" und "ungewöhnliches Verhalten" sein.
   "notlageId":1,  
   "dvp":
       {"dvpID":1442},  
-  "status":"IN_BEARBEITUNG",  
-  "origin":"ungewöhnliches Verhalten",  
+  "status":"IN_BEARBEITUNG",   
   "idOrigin":"4",  
   "geloest":false,  
   "bestaetigt":false,  
@@ -28,26 +27,21 @@ origin kann "ungewöhnliche Route" und "ungewöhnliches Verhalten" sein.
 
 
 
+BP Kontext BeN Topic (Bezugsperson, Kontext: "Behebung einer Notlage"-Topic):  
+Kafka Topic: BPMeta.t 
 
-BP Verfügbarkeit:  
-Kafka Topic: BPMeta.t  
 
-
-Dies hier sit nur das grobe Konzept, was auf dem Kafka Topik gepostet werden soll.  
+Dies hier ist nur das grobe Konzept, was auf dem Kafka Topik gepostet werden soll.  
 
 bp_id  
 bp_id_ext  
 kontaktdaten  
 anwesenheitList  
-kommunikationskanalList  
+kommunikationskanalList    
 
   
 
 ### Kafka Event Struktur  
-
-![](Grafik-Events.png)
-
-![](Grafik-Events-2.jpg)
 
 ![](Grafk-Events-19-02-02.png)
 
@@ -57,7 +51,7 @@ kommunikationskanalList
 
 ------
 
-### Stream: Ungewöhnliches Verhalten
+### Stream: UVE Topic (aus Domäne "Ungewöhnliches Verhalten")
 
 ------
 
@@ -68,7 +62,7 @@ Daraus bildet der MS-Notlage eine Notlage, über die BPs informiert werden solle
 
 ------
 
-### Stream: Ungewöhnlicher Ort
+### Stream: Event Bus (aus Domäne "Ungewöhnlicher Ort")
 
 ------
 
@@ -79,7 +73,7 @@ Daraus bildet der MS-Notlage eine Notlage, über die BPs informiert werden solle
 
 ------
 
-### Stream: BP Core Daten
+### Stream: Bezugsperson Topic (aus Domäne "Dementiell veränderte Person")
 
 ------
 
@@ -100,7 +94,7 @@ Der MS-FA prüft, ob Informationen des Events relevant sind.
 
 **Notlage wurde angelegt**
 
-MS-Notlage generiert eine Notlage und teilt diese über den Notlage Event-Stream.
+MS-Notlage generiert eine Notlage und teilt diese über den Notlage Topic Event-Stream.
 MS-BP lauscht darauf und benachrichtigt die entsprechenden Bezugspersonen über die Notlage.
 Dieses Event wird auch für Änderungen an der Notlage genutzt.
 
@@ -110,9 +104,15 @@ Dieses Event wird auch für Änderungen an der Notlage genutzt.
 
 ------
 
-**Bezugsperson Meta Daten haben sich geändert**
+**Daten der Bezugsperson in dem Kontext unserer Domäne haben sich geändert**
 
 MS-BP generiert bei Änderung an einer Bezugsperson ein Event, auf das der MS-FA lauscht.
+
+------
+
+**API-CALL: Bezugsperson hat eine Notlage bestätigt und schickt sich an, diese zu lösen**
+
+MS-BP nutzt die API "Notlage bestätigen" des MS-Notlage, um mitzugteilen, dass eine Notlage bestätigt wurde.
 
 ------
 
@@ -121,3 +121,19 @@ MS-BP generiert bei Änderung an einer Bezugsperson ein Event, auf das der MS-FA
 MS-BP nutzt die API "Notlage lösen" des MS-Notlage, um mitzuteilen, dass eine Notlage gelöst wurde.
 
 ------
+
+------
+
+### Alte Versionen des Event Models
+
+------
+
+**Version 1**
+
+![](Grafik-Events-2.jpg)
+
+------
+
+**Version 2**
+
+![](Grafik-Events.png)
