@@ -132,9 +132,29 @@ MS-BP nutzt die API "Notlage lösen" des MS-Notlage, um mitzuteilen, dass eine N
 
 ![](Grafik-Events.jpg)
 
+1. Notlage wird erzeugt
+2. BP-Service/N-Service holen sich die Notlage
+3. Benachrichtigung an BPs senden
+4. Benachrichtigung wird angenommen
+5. Notlage als "angenommen" kennzeichnen
+6. BP-Service/N-Service holen sich die Notlage
+7. Notlage wird gelöst
+8. Notlage ist gelöst
+α. Verfügbarkeit geändert
+β. neue Informationen zu BP-Service 
 ------
 
 **Version 2**
+
+Änderung zu Version 1:
+- Es gibt nicht nur einen Owner des Notlage-Topics der veröffentlicht.
+ -> Notlage-Microservice lauscht auf Topics, die Notlagen erkennen(Ungewöhnliches Verhalten, ungewöhnlicher Ort). Veröffentlicht in Notlagen-Topic
+- Bezugspersonen-Microservice pushed auf Bezugspersonen-Topic und ist nicht Owner
+ -> BP-Microservice lauscht auf Bezugsperson-Topic und veröffentlicht in BP Metadaten
+-FA nicht berücksichtigt, da nicht Teil des Szenarios
+ -> FA berücksichtigt
+
+
 
 ![](Grafik-Events-2.jpg)
 
