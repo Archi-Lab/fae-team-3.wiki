@@ -147,12 +147,12 @@ MS-BP nutzt die API "Notlage lösen" des MS-Notlage, um mitzuteilen, dass eine N
 **Version 2**
 
 Änderung zu Version 1:
-- Es gibt nicht nur einen Owner des Notlage-Topics der veröffentlicht.
- -> Notlage-Microservice lauscht auf Topics, die Notlagen erkennen(Ungewöhnliches Verhalten, ungewöhnlicher Ort). Veröffentlicht in Notlagen-Topic
-- Bezugspersonen-Microservice pushed auf Bezugspersonen-Topic und ist nicht Owner
- -> BP-Microservice lauscht auf Bezugsperson-Topic und veröffentlicht in BP Metadaten
--FA nicht berücksichtigt, da nicht Teil des Szenarios
- -> FA berücksichtigt
+- Es gibt nicht nur einen Owner des Notlage-Topics der veröffentlicht.  
+ -> Notlage-Microservice lauscht auf Topics, die Notlagen erkennen(Ungewöhnliches Verhalten, ungewöhnlicher Ort). Veröffentlicht in Notlagen-Topic  
+- Bezugspersonen-Microservice pushed auf Bezugspersonen-Topic und ist nicht Owner  
+ -> BP-Microservice lauscht auf Bezugsperson-Topic und veröffentlicht in BP Metadaten  
+-FA nicht berücksichtigt, da nicht Teil des Szenarios  
+ -> FA berücksichtigt  
 
 
 
@@ -161,5 +161,13 @@ MS-BP nutzt die API "Notlage lösen" des MS-Notlage, um mitzuteilen, dass eine N
 ------
 
 **Version 3**
+
+Änderung zu Version 2:
+
+- API-Call umbenannt, da Notlage nur BP intern bestätigt wird, aber in dem Notlagen-Microservice gelöst wird.
+
+- Leichte Anpassung.
+- Saubere Darstellung.
+- Legende hinzugefügt.
 
 ![](Grafik-Events.png)
