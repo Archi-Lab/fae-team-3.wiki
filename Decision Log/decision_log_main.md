@@ -1,6 +1,12 @@
 Entscheidungen, die das Eventing betreffen, finden Sie [hier](events_main).  
 Verschiedene Versionen des Domain Models finden Sie [hier](domain_modell_main).
 
+## 14.12.2018 Update des Ablaufdiagramms für unser Szenario, mit Events
+**Entscheidung**
+Erstellung eines Ablaufdiagramms mit Events für das gegebene Szenario als Diskussionsgrundlage
+
+![](G2.png)
+
 ## 23.11.2018 Auslagerung Benachrichtigung in einen eigenen Microservice 
 **Ausgangssituation:**  
 Aktuell wird die Funktion der technischen Benachrichtigung als Teil des Microservice BP gesehen.
