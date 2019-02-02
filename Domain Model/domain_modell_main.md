@@ -63,3 +63,25 @@ Services:
 - BP abgleichen: Dieser Service holt von der externen Domäne "dementiell veränderte Person" alle notwendigen Informationen, die für die Subdomäne "BP" notwendig sind
 - Vertrauenswürdigkeit prüfen: Die Subdomäne "Fachlicher Administrator" kann mittels dieses Services alle Informationen von "BP" abfragen, die er benötigt, um die Vertrauenswürdigkeit einer BP zu ermitteln
 - Benachrichtigung versenden: Die Subdomäne "Notlage" kann hier nach dem Erzeugen einer Notlage die Subdomäne "BP" darüber informieren, dass zu einer bestimmten Notlage die dazugehörigen BPs informiert werden sollen
+
+------
+
+------
+
+### Vorherige Versionen
+
+**Version 1**
+
+![](181026_Domain-Model-1.png)
+
+------
+
+**Version 2**
+
+![](181101_Domain-Model-1.png)
+
+------
+
+**Version 3**
+
+![](181107_Domain-Model-1.png)
