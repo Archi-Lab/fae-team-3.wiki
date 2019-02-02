@@ -14,6 +14,14 @@ Noch keine Entscheidung getroffen.
 *Update:  
 Wird im Rahmen des Projektes nicht mehr umgesetzt.
 
+## 14.11.2018 Erstellung eines Ablaufdiagramms für unser Szenario
+**Ausgangssituation**
+Unklarheiten über die genauen Abläufe und Zuständigkeiten der MS
+
+**Entscheidung**
+Erstellung eines Ablaufdiagramms für das gegebene Szenario als Diskussionsgrundlage
+
+![G1.png]
 
 ## 14.11.2018 Bezugsperson zur Bestätigung/Lösung einer Notlage 
 
