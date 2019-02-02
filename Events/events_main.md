@@ -98,6 +98,11 @@ MS-Notlage generiert eine Notlage und teilt diese über den Notlage Topic Event-
 MS-BP lauscht darauf und benachrichtigt die entsprechenden Bezugspersonen über die Notlage.
 Dieses Event wird auch für Änderungen an der Notlage genutzt.
 
+**Notlage wurde bestätigt**
+Externer API-Call führt dazu, dass der Zustand der Notlage sich ändert. Es wird eine aktuelle Version veröffentlicht.
+
+**Notlage wurde gelöst**
+Externer API-Call führt dazu, dass der Zustand der Notlage sich ändert. Es wird eine aktuelle Version veröffentlicht.
 ------
 
 ### BP Kontext BeN-Topic
