@@ -8,7 +8,7 @@ Es kann sinnvoll sein die Funktion auszulagern, da es als eine technischer Diens
 
 **Entscheidung:**  
 Noch keine Entscheidung getroffen.
-
+*Update: Wird im Rahmen des Projektes nicht mehr umgesetzt.
 
 
 ## 14.11.2018 Bezugsperson zur Bestätigung/Lösung einer Notlage 
