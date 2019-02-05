@@ -80,7 +80,7 @@ Daraus bildet der MS-Notlage eine Notlage, über die BPs informiert werden solle
 **Bezugsperson verändert**
 
 Event informiert über geänderte Daten zu einer Bezugsperson, wird von externen Domänen generiert.
-Der MS-FA prüft, ob Informationen des Events relevant sind.
+Der MS-BP prüft, ob Informationen des Events relevant sind.
 
 ------
 
