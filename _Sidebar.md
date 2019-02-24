@@ -28,3 +28,6 @@
 
 10. **[Tutorial](tutorial_main)**  
 
+11. **[Technische Aufgabenbeschreibung MS](beschr_ms)**
+
+12. **[Ausblick/Vision](vis)**

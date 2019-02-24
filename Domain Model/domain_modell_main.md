@@ -75,7 +75,7 @@ Services:
 ![](ben_ctx_map-000.png)  
 
 Vorgehen:    
-Erste Idee einer Context Map für die Entitiys, Objects und Attributes.
+Erste Idee einer Context Map für die Entitys, Objects und Attributes.
 
 ------
 
