@@ -70,12 +70,21 @@ Services:
 
 ### Vorherige Versionen
 
+**Version 0**
+
+![](ben_ctx_map-000.png)  
+
+Vorgehen:    
+Erste Idee einer Context Map für die Entitiys, Objects und Attributes.
+
+------
+
 **Version 1**
 
 ![](181026_Domain-Model-1.png)  
 
 Vorgehen:    
-Erster Versuch die Domäne aufzuspalten.  
+Erster Versuch die Domäne aufzuspalten, kompletter Neuentwurf.  
 Value Objects und Entities, Aggregates identifiziert und Roots spezifiziert.
 Im ersten Schritt sollte jeder Aggregate-Root einem Microservice entsprechen.
 Services(DDD) wurden nicht berücksichtigt.  
