@@ -84,7 +84,7 @@ Erste Idee einer Context Map für die Entitys, Objects und Attributes.
 ![](181026_Domain-Model-1.png)  
 
 Vorgehen:    
-Erster Versuch die Domäne aufzuspalten, kompletter Neuentwurf.  
+Erster Versuch die Subdomäne aufzuspalten, kompletter Neuentwurf.  
 Value Objects und Entities, Aggregates identifiziert und Roots spezifiziert.
 Im ersten Schritt sollte jeder Aggregate-Root einem Microservice entsprechen.
 Services(DDD) wurden nicht berücksichtigt.  
