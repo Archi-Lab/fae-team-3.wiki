@@ -15,7 +15,7 @@
 - Bei Benachrichtigungen über unterschiedliche Kanäle (außer einer App mit Push Notification), tritt die Frage auf, auf welche Weise BPs überhaupt die Annahme einer Notlage bestätigen sollen. Bei E-Mail, SMS, WhatsApp oder ähnlichen textbasierten Benachrichtigungen kann nicht direkt ein Bedienelement zur Verfügung gestellt werden, mit dem der Nutzer eine Notlage bestätigen oder ablehnen kann.
 Die naheliegende Idee den Nutzer eine Antwortnachricht verfassen zu lassen (Bspw. OK oder Abgelehnt) ist umständlich, fehleranfällig und aus MCI Gesichtspunkten als ungünstig zu bewerten.
 
-### Ideen zur Lösung
+### Ideen zur Lösung mit dem aktuellen Ansatz
 
 - Rechtemanagement & Sicherheitskonzept: Implementierung eines Rechtemanagements, bei dem klar definiert ist welche Personen welche Rechte haben. Umsetzung von Authentisierung und Verschlüsselung um das System abzusichern und das Sicherheitskonzept durchzusetzen.
 
