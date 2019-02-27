@@ -1,4 +1,4 @@
-# Team "Behebung einer Notlage" - Wiki & Dokumentation
+# Team „Behebung einer Notlage“ — Wiki & Dokumentation
 
 ## Teammitglieder
 
