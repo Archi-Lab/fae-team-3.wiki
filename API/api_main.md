@@ -193,27 +193,6 @@ Vollständigkeitshalber existieren weitere APIs, deren Funktionalität durch Eve
  
   
 
-### Format der Ressourcen
-
-#### Notlage (Beispiel)
-
-
-
-#### Bezugsperson(Beispiel)
-
-#### Benachrichtigung(Beispiel)
-
-#### Anwesenheit(Beispiel)
-
-
-
-
-
-
-
-
-
-
 ## Version 1
 
 **APIs MS-Notlage**
