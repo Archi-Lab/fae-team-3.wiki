@@ -190,25 +190,8 @@ Vollständigkeitshalber existieren weitere APIs, deren Funktionalität durch Eve
 
 ![](APIs.png)
 
+ 
   
-
-
-
-Allgemein gilt 
-
-ablauf erklärung. nutzungsregeln
-
-beachte streams.
-
-
-
-todo liste
-
-z.b. code für wenn kafka ausfällt.  
-
-  
-
-
 
 ### Format der Ressourcen
 
